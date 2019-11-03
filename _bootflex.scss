@@ -1,0 +1,41 @@
+/*!
+ * BootFlex 1.0.0
+ * Compatibility Hybrid of Bootstrap 3 and 4
+ */
+
+// Core variables and mixins
+@import "bootflex/variables";
+@import "bootflex/mixins";
+
+// Reset and dependencies
+@import "bootflex/normalize";
+@import "bootflex/print";
+
+// Core CSS
+@import "bootflex/scaffolding";
+@import "bootflex/type";
+@import "bootflex/grid";
+@import "bootflex/tables";
+@import "bootflex/forms";
+@import "bootflex/buttons";
+
+// Components
+@import "bootflex/component-animations";
+@import "bootflex/dropdowns";
+@import "bootflex/button-groups";
+@import "bootflex/input-groups";
+@import "bootflex/navs";
+@import "bootflex/navbar";
+@import "bootflex/thumbnails";
+@import "bootflex/progress-bars";
+@import "bootflex/panels";
+@import "bootflex/responsive-embed";
+@import "bootflex/wells";
+@import "bootflex/close";
+
+// Components w/ JavaScript
+@import "bootflex/modals";
+
+// Utility classes
+@import "bootflex/utilities";
+@import "bootflex/responsive-utilities";

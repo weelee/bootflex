@@ -1,0 +1,9 @@
+
+@mixin clearfix() {
+  // &:before,
+  &:after {
+    display: block;
+    clear: both;
+    content: "";
+  }
+}
