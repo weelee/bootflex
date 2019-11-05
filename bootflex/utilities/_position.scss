@@ -6,7 +6,7 @@
     $infix: breakpoint-infix($breakpoint, $grid-breakpoints);
 
     @each $position in $positions {
-      .position#{$infix}-#{position} { position: $position !important; }
+      .position#{$infix}-#{$position} { position: $position !important; }
     }
   }
 }

@@ -5473,79 +5473,79 @@ a.bg-danger:focus {
 .overflow-hidden {
   overflow: hidden !important; }
 
-.position-position {
+.position-static {
   position: static !important; }
 
-.position-position {
+.position-relative {
   position: relative !important; }
 
-.position-position {
+.position-absolute {
   position: absolute !important; }
 
-.position-position {
+.position-fixed {
   position: fixed !important; }
 
-.position-position {
+.position-sticky {
   position: sticky !important; }
 
 @media (min-width: 576px) {
-  .position-xm-position {
+  .position-xm-static {
     position: static !important; }
-  .position-xm-position {
+  .position-xm-relative {
     position: relative !important; }
-  .position-xm-position {
+  .position-xm-absolute {
     position: absolute !important; }
-  .position-xm-position {
+  .position-xm-fixed {
     position: fixed !important; }
-  .position-xm-position {
+  .position-xm-sticky {
     position: sticky !important; } }
 
 @media (min-width: 768px) {
-  .position-sm-position {
+  .position-sm-static {
     position: static !important; }
-  .position-sm-position {
+  .position-sm-relative {
     position: relative !important; }
-  .position-sm-position {
+  .position-sm-absolute {
     position: absolute !important; }
-  .position-sm-position {
+  .position-sm-fixed {
     position: fixed !important; }
-  .position-sm-position {
+  .position-sm-sticky {
     position: sticky !important; } }
 
 @media (min-width: 992px) {
-  .position-md-position {
+  .position-md-static {
     position: static !important; }
-  .position-md-position {
+  .position-md-relative {
     position: relative !important; }
-  .position-md-position {
+  .position-md-absolute {
     position: absolute !important; }
-  .position-md-position {
+  .position-md-fixed {
     position: fixed !important; }
-  .position-md-position {
+  .position-md-sticky {
     position: sticky !important; } }
 
 @media (min-width: 1200px) {
-  .position-lg-position {
+  .position-lg-static {
     position: static !important; }
-  .position-lg-position {
+  .position-lg-relative {
     position: relative !important; }
-  .position-lg-position {
+  .position-lg-absolute {
     position: absolute !important; }
-  .position-lg-position {
+  .position-lg-fixed {
     position: fixed !important; }
-  .position-lg-position {
+  .position-lg-sticky {
     position: sticky !important; } }
 
 @media (min-width: 1440px) {
-  .position-xl-position {
+  .position-xl-static {
     position: static !important; }
-  .position-xl-position {
+  .position-xl-relative {
     position: relative !important; }
-  .position-xl-position {
+  .position-xl-absolute {
     position: absolute !important; }
-  .position-xl-position {
+  .position-xl-fixed {
     position: fixed !important; }
-  .position-xl-position {
+  .position-xl-sticky {
     position: sticky !important; } }
 
 .fixed-top {
