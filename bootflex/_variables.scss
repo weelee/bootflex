@@ -49,6 +49,8 @@ $link-hover-color:      darken($link-color, 15%) !default;
 //** Link hover decoration.
 $link-hover-decoration: underline !default;
 
+$link-decoration:                         none !default;
+
 
 //== Typography
 //
@@ -129,6 +131,10 @@ $border-radius-small:       .1875rem !default;
 
 $border-width:                1px !default;
 
+$input-btn-font-size:         $font-size-base !default;
+$input-btn-font-size-sm:      $font-size-small !default;
+$input-btn-font-size-lg:      $font-size-large !default;
+
 $input-btn-padding-y:         .375rem !default;
 $input-btn-padding-x:         .75rem !default;
 
@@ -138,8 +144,13 @@ $input-btn-padding-x-sm:      .5rem !default;
 $input-btn-padding-y-lg:      .5rem !default;
 $input-btn-padding-x-lg:      1rem !default;
 
-$input-padding-y:                       $input-btn-padding-y !default;
-$input-padding-x:                       $input-btn-padding-x !default;
+$form-check-input-gutter:               1.25rem !default;
+$form-check-input-margin-y:             .3rem !default;
+$form-check-input-margin-x:             .25rem !default;
+
+$form-check-inline-margin-x:            .75rem !default;
+$form-check-inline-input-margin-x:      .3125rem !default;
+
 
 //** Global color for active items (e.g., navs or dropdowns).
 $component-active-color:    #fff !default;
@@ -246,6 +257,19 @@ $input-color-placeholder:        #999 !default;
 $input-btn-line-height:       $line-height-base !default;
 $input-btn-line-height-sm:    $line-height-sm !default;
 $input-btn-line-height-lg:    $line-height-lg !default;
+
+$input-padding-y:                       $input-btn-padding-y !default;
+$input-padding-x:                       $input-btn-padding-x !default;
+
+$input-padding-y-sm:                    $input-btn-padding-y-sm !default;
+$input-padding-x-sm:                    $input-btn-padding-x-sm !default;
+$input-font-size-sm:                    $input-btn-font-size-sm !default;
+$input-line-height-sm:                  $input-btn-line-height-sm !default;
+
+$input-padding-y-lg:                    $input-btn-padding-y-lg !default;
+$input-padding-x-lg:                    $input-btn-padding-x-lg !default;
+$input-font-size-lg:                    $input-btn-font-size-lg !default;
+$input-line-height-lg:                  $input-btn-line-height-lg !default;
 
 $input-line-height:                     $input-btn-line-height !default;
 $input-line-height-sm:                  $input-btn-line-height-sm !default;
@@ -959,6 +983,7 @@ $sizes: map-merge(
 );
 
 $enable-rounded: true !default;
+$enable-pointer-cursor-for-buttons:           true !default;
 
 $white:    #fff !default;
 $gray-100: #f8f9fa !default;
@@ -973,6 +998,8 @@ $gray-900: #212529 !default;
 $black:    #000 !default;
 
 $body-color:                $gray-900 !default;
+
+$table-caption-color:         $text-muted !default;
 
 $rounded-pill:                50rem !default;
 
@@ -1012,6 +1039,13 @@ $font-weight-light:           300 !default;
 $font-weight-normal:          400 !default;
 $font-weight-bold:            700 !default;
 $font-weight-bolder:          bolder !default;
+
+$font-weight-base:            $font-weight-normal !default;
+$dt-font-weight:              $font-weight-bold !default;
+
+$paragraph-margin-bottom:   1rem !default;
+$headings-margin-bottom:      $spacer / 2 !default;
+$label-margin-bottom:                   .5rem !default;
 
 $modal-inner-padding:               1rem !default;
 

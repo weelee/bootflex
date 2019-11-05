@@ -3,10 +3,20 @@
 // Used only by Bootstrap to generate the correct number of grid classes given
 // any value of `$grid-columns`.
 
+@mixin make-col-only($class) {
+  .col-#{$class} {
+    flex-basis: 0;
+    flex-grow: 1;
+    max-width: 100%;
+    padding-right: floor(($grid-gutter-width / 2));
+    padding-left: ceil(($grid-gutter-width / 2));
+  }
+}
+
 // [converter] This is defined recursively in LESS, but Sass supports real loops
-@mixin make-grid-columns($i: 1, $list: ".col-xs-#{$i}, .col-sm-#{$i}, .col-md-#{$i}, .col-lg-#{$i}") {
+@mixin make-grid-columns($i: 1, $list: ".col-xs-#{$i}, .col-xm-#{$i}, .col-sm-#{$i}, .col-md-#{$i}, .col-lg-#{$i}, .col-xl-#{$i}") {
   @for $i from (1 + 1) through $grid-columns {
-    $list: "#{$list}, .col-xs-#{$i}, .col-sm-#{$i}, .col-md-#{$i}, .col-lg-#{$i}";
+    $list: "#{$list}, .col-xs-#{$i}, .col-xm-#{$i}, .col-sm-#{$i}, .col-md-#{$i}, .col-lg-#{$i}, .col-xl-#{$i}";
   }
   #{$list} {
     position: relative;
@@ -15,6 +25,7 @@
     // Inner gutter via padding
     padding-right: floor(($grid-gutter-width / 2));
     padding-left: ceil(($grid-gutter-width / 2));
+    width: 100%;
     flex-grow: 0;
     flex-shrink: 0;
   }
@@ -87,9 +98,11 @@
 
 @mixin calc-grid-column($index, $class, $type) {
   @if ($type == width) and ($index > 0) {
+
     .col-#{$class}-#{$index} {
       // width: percentage(($index / $grid-columns));
       flex-basis: percentage(($index / $grid-columns));
+      max-width: percentage(($index / $grid-columns));
     }
   }
   @if ($type == push) and ($index > 0) {
@@ -121,6 +134,10 @@
 
 // [converter] This is defined recursively in LESS, but Sass supports real loops
 @mixin loop-grid-columns($columns, $class, $type) {
+  @if ($type == width) {
+    // BS4 special:
+    @include make-col-only($class);
+  }
   @for $i from 0 through $columns {
     @include calc-grid-column($i, $class, $type);
   }

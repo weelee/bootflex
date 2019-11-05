@@ -462,13 +462,38 @@ textarea.form-control {
 // [converter] extracted from `.form-inline` for libsass compatibility
 @mixin form-inline {
 
+  @media (min-width: $screen-sm-min) {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center; // Prevent shorter elements from growing to same height as others (e.g., small buttons growing to normal sized button height)
+    margin-right: -#{$input-padding-x-sm};
+    margin-left: -#{$input-padding-x-sm};
+  }
+
+  .form-check {
+    width: 100%;
+  }
+
   // Kick in the inline
   @media (min-width: $screen-sm-min) {
+
+    label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0;
+      margin-right: $input-padding-x-sm;
+    }
+
     // Inline-block all the things for "inline"
     .form-group {
-      display: inline-block;
+      display: flex;
+      flex: 0 0 auto;
+      flex-flow: row wrap;
+      align-items: center;
       margin-bottom: 0;
-      vertical-align: middle;
+      padding-right: #{$input-padding-x-sm};
+      padding-left: #{$input-padding-x-sm};
     }
 
     // In navbar-form, allow folks to *not* use `.form-group`
@@ -484,8 +509,7 @@ textarea.form-control {
     }
 
     .input-group {
-      display: inline-table;
-      vertical-align: middle;
+      width: auto;
 
       .input-group-addon,
       .input-group-btn,
@@ -508,10 +532,11 @@ textarea.form-control {
     // then undo the floating of radios and checkboxes to match.
     .radio,
     .checkbox {
-      display: inline-block;
-      margin-top: 0;
-      margin-bottom: 0;
-      vertical-align: middle;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: auto;
+      padding-left: 0;
 
       label {
         padding-left: 0;
@@ -520,6 +545,9 @@ textarea.form-control {
     .radio input[type="radio"],
     .checkbox input[type="checkbox"] {
       position: relative;
+      flex-shrink: 0;
+      margin-top: 0;
+      margin-right: $form-check-input-margin-x;
       margin-left: 0;
     }
 
@@ -570,9 +598,11 @@ textarea.form-control {
   // labels on narrow viewports stack the same as a default form example.
   @media (min-width: $screen-sm-min) {
     .control-label {
-      padding-top: ($padding-base-vertical + 1); // Default padding plus a border
-      margin-bottom: 0;
-      text-align: right;
+      padding-top: calc(#{$input-padding-y} + #{$input-border-width});
+      padding-bottom: calc(#{$input-padding-y} + #{$input-border-width});
+      margin-bottom: 0; // Override the `<label>/<legend>` default
+      @include font-size(inherit); // Override the `<legend>` default
+      line-height: $input-line-height;
     }
   }
 
@@ -591,16 +621,20 @@ textarea.form-control {
   .form-group-lg {
     @media (min-width: $screen-sm-min) {
       .control-label {
-        padding-top: ($padding-large-vertical + 1);
-        font-size: $font-size-large;
+        padding-top: calc(#{$input-padding-y-lg} + #{$input-border-width});
+        padding-bottom: calc(#{$input-padding-y-lg} + #{$input-border-width});
+        @include font-size($input-font-size-lg);
+        line-height: $input-line-height-lg;
       }
     }
   }
   .form-group-sm {
     @media (min-width: $screen-sm-min) {
       .control-label {
-        padding-top: ($padding-small-vertical + 1);
-        font-size: $font-size-small;
+        padding-top: calc(#{$input-padding-y-sm} + #{$input-border-width});
+        padding-bottom: calc(#{$input-padding-y-sm} + #{$input-border-width});
+        @include font-size($input-font-size-sm);
+        line-height: $input-line-height-sm;
       }
     }
   }

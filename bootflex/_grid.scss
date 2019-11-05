@@ -58,6 +58,10 @@
 }
 
 
+.row [class*="col-"] {
+  max-width: 100%;
+}
+
 // Columns
 //
 // Common styles for small and large grid columns
@@ -72,6 +76,9 @@
 
 @include make-grid(xs);
 
+@media (min-width: $screen-xm-min) {
+  @include make-grid(xm);
+}
 
 // Small grid
 //
@@ -98,4 +105,8 @@
 
 @media (min-width: $screen-lg-min) {
   @include make-grid(lg);
+}
+
+@media (min-width: $screen-xl-min) {
+  @include make-grid(xl);
 }

@@ -4,8 +4,7 @@
   "description": "Bootflex is a compatibility hybrid of Bootstrap 3 and 4",
   "style": "_bootstrap.scss",
   "sass": "_bootstrap.scss",
-  "files": [
-  ],
+  "files": [],
   "repository": {
     "type": "git",
     "url": "git://github.com/twbs/bootstrap-sass"
@@ -26,8 +25,8 @@
     "url": "https://github.com/twbs/bootstrap-sass/issues"
   },
   "devDependencies": {
-    "node-sass": "^4.9.3",
+    "ejs": "~2.6.1",
     "mincer": "~1.4.0",
-    "ejs": "~2.6.1"
+    "node-sass": "^4.13.0"
   }
 }
