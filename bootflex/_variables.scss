@@ -445,7 +445,7 @@ $navbar-height:                    3.125rem !default; //50px !default;
 $navbar-margin-bottom:             $line-height-computed !default;
 $navbar-border-radius:             $border-radius-base !default;
 $navbar-padding-horizontal:        $spacer !default;
-$navbar-padding-vertical:          $spacer / 2 !default;
+$navbar-padding-vertical:          (($navbar-height - $line-height-computed) / 2) !default;
 $navbar-collapse-max-height:       340px !default;
 
 $navbar-default-color:             #777 !default;
@@ -1025,6 +1025,8 @@ $grid-breakpoints: (
 $displays: none, inline, inline-block, block, table, table-row, table-cell, flex, inline-flex !default;
 $overflows: auto, hidden !default;
 $positions: static, relative, absolute, fixed, sticky !default;
+$text-alignments: left, center, right, justify !default;
+$text-transforms: lowercase, uppercase, capitalize !default;
 
 $zindex-dropdown:                   1000 !default;
 $zindex-sticky:                     1020 !default;

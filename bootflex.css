@@ -508,29 +508,119 @@ mark,
   padding: .2em;
   background-color: #fcf8e3; }
 
-.text-left {
-  text-align: left; }
-
-.text-right {
-  text-align: right; }
-
-.text-center {
-  text-align: center; }
-
-.text-justify {
-  text-align: justify; }
-
 .text-nowrap {
   white-space: nowrap; }
 
+.text-left {
+  text-align: left !important; }
+
+.text-center {
+  text-align: center !important; }
+
+.text-right {
+  text-align: right !important; }
+
+.text-justify {
+  text-align: justify !important; }
+
+@media (min-width: 576px) {
+  .text-xm-left {
+    text-align: left !important; }
+  .text-xm-center {
+    text-align: center !important; }
+  .text-xm-right {
+    text-align: right !important; }
+  .text-xm-justify {
+    text-align: justify !important; } }
+
+@media (min-width: 768px) {
+  .text-sm-left {
+    text-align: left !important; }
+  .text-sm-center {
+    text-align: center !important; }
+  .text-sm-right {
+    text-align: right !important; }
+  .text-sm-justify {
+    text-align: justify !important; } }
+
+@media (min-width: 992px) {
+  .text-md-left {
+    text-align: left !important; }
+  .text-md-center {
+    text-align: center !important; }
+  .text-md-right {
+    text-align: right !important; }
+  .text-md-justify {
+    text-align: justify !important; } }
+
+@media (min-width: 1200px) {
+  .text-lg-left {
+    text-align: left !important; }
+  .text-lg-center {
+    text-align: center !important; }
+  .text-lg-right {
+    text-align: right !important; }
+  .text-lg-justify {
+    text-align: justify !important; } }
+
+@media (min-width: 1440px) {
+  .text-xl-left {
+    text-align: left !important; }
+  .text-xl-center {
+    text-align: center !important; }
+  .text-xl-right {
+    text-align: right !important; }
+  .text-xl-justify {
+    text-align: justify !important; } }
+
 .text-lowercase {
-  text-transform: lowercase; }
+  text-transform: lowercase !important; }
 
 .text-uppercase, .initialism {
-  text-transform: uppercase; }
+  text-transform: uppercase !important; }
 
 .text-capitalize {
-  text-transform: capitalize; }
+  text-transform: capitalize !important; }
+
+@media (min-width: 576px) {
+  .text-xm-lowercase {
+    text-transform: lowercase !important; }
+  .text-xm-uppercase {
+    text-transform: uppercase !important; }
+  .text-xm-capitalize {
+    text-transform: capitalize !important; } }
+
+@media (min-width: 768px) {
+  .text-sm-lowercase {
+    text-transform: lowercase !important; }
+  .text-sm-uppercase {
+    text-transform: uppercase !important; }
+  .text-sm-capitalize {
+    text-transform: capitalize !important; } }
+
+@media (min-width: 992px) {
+  .text-md-lowercase {
+    text-transform: lowercase !important; }
+  .text-md-uppercase {
+    text-transform: uppercase !important; }
+  .text-md-capitalize {
+    text-transform: capitalize !important; } }
+
+@media (min-width: 1200px) {
+  .text-lg-lowercase {
+    text-transform: lowercase !important; }
+  .text-lg-uppercase {
+    text-transform: uppercase !important; }
+  .text-lg-capitalize {
+    text-transform: capitalize !important; } }
+
+@media (min-width: 1440px) {
+  .text-xl-lowercase {
+    text-transform: lowercase !important; }
+  .text-xl-uppercase {
+    text-transform: uppercase !important; }
+  .text-xl-capitalize {
+    text-transform: capitalize !important; } }
 
 .text-muted {
   color: #777777; }
@@ -3659,7 +3749,7 @@ tbody.collapse.in {
 .navbar-brand {
   float: left;
   height: 3.125rem;
-  padding: 0.5rem 1rem;
+  padding: 1.0625rem 1rem;
   font-size: 1.25rem;
   line-height: 1rem; }
   .navbar-brand:hover, .navbar-brand:focus {
@@ -3696,7 +3786,7 @@ tbody.collapse.in {
       display: none; } }
 
 .navbar-nav {
-  margin: 0.25rem -1rem; }
+  margin: 0.53125rem -1rem; }
   .navbar-nav > li > a {
     padding-top: 10px;
     padding-bottom: 10px;
@@ -3724,8 +3814,8 @@ tbody.collapse.in {
       .navbar-nav > li {
         float: left; }
         .navbar-nav > li > a {
-          padding-top: 0.5rem;
-          padding-bottom: 0.5rem; } }
+          padding-top: 1.0625rem;
+          padding-bottom: 1.0625rem; } }
 
 .navbar-form {
   padding: 10px 1rem;
@@ -5383,20 +5473,80 @@ a.bg-danger:focus {
 .overflow-hidden {
   overflow: hidden !important; }
 
-.position-static {
+.position-position {
   position: static !important; }
 
-.position-relative {
+.position-position {
   position: relative !important; }
 
-.position-absolute {
+.position-position {
   position: absolute !important; }
 
-.position-fixed {
+.position-position {
   position: fixed !important; }
 
-.position-sticky {
+.position-position {
   position: sticky !important; }
+
+@media (min-width: 576px) {
+  .position-xm-position {
+    position: static !important; }
+  .position-xm-position {
+    position: relative !important; }
+  .position-xm-position {
+    position: absolute !important; }
+  .position-xm-position {
+    position: fixed !important; }
+  .position-xm-position {
+    position: sticky !important; } }
+
+@media (min-width: 768px) {
+  .position-sm-position {
+    position: static !important; }
+  .position-sm-position {
+    position: relative !important; }
+  .position-sm-position {
+    position: absolute !important; }
+  .position-sm-position {
+    position: fixed !important; }
+  .position-sm-position {
+    position: sticky !important; } }
+
+@media (min-width: 992px) {
+  .position-md-position {
+    position: static !important; }
+  .position-md-position {
+    position: relative !important; }
+  .position-md-position {
+    position: absolute !important; }
+  .position-md-position {
+    position: fixed !important; }
+  .position-md-position {
+    position: sticky !important; } }
+
+@media (min-width: 1200px) {
+  .position-lg-position {
+    position: static !important; }
+  .position-lg-position {
+    position: relative !important; }
+  .position-lg-position {
+    position: absolute !important; }
+  .position-lg-position {
+    position: fixed !important; }
+  .position-lg-position {
+    position: sticky !important; } }
+
+@media (min-width: 1440px) {
+  .position-xl-position {
+    position: static !important; }
+  .position-xl-position {
+    position: relative !important; }
+  .position-xl-position {
+    position: absolute !important; }
+  .position-xl-position {
+    position: fixed !important; }
+  .position-xl-position {
+    position: sticky !important; } }
 
 .fixed-top {
   position: fixed;
