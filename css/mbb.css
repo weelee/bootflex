@@ -1130,8 +1130,8 @@ b, strong, .bold, .font-weight-bold {
 .bg-hover-white-03:hover {
   background-color: rgba(255, 255, 255, 0.3); }
 
-.stroke-medium svg {
-  stroke: #9d9d9d; }
+.stroke-mineshaft svg {
+  stroke: #373737; }
 
 .stroke-hover-dark:hover svg {
   stroke: #171717; }
