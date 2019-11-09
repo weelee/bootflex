@@ -1,0 +1,338 @@
+// Color contrast
+@function color-yiq($color, $dark, $light, $threshold) {
+  $r: red($color);
+  $g: green($color);
+  $b: blue($color);
+
+  $yiq: (($r * 299) + ($g * 587) + ($b * 114)) / 1000;
+
+  @if ($yiq >= $threshold) {
+    @return $dark;
+  } @else {
+    @return $light;
+  }
+}
+
+// caret
+@mixin caret() {
+  position: relative;
+  padding-right: 2.5rem;
+
+  &:after {
+    position: absolute;
+    top: 50%;
+    right: 1rem;
+    display: block;
+    content: "";
+    width: .7rem;
+    height: .7rem;
+    border-style: solid;
+    border-width: 2px;
+    border-color: transparent;
+    border-right-color: $medium;
+    border-bottom-color: $medium;
+    transform: translateY(-75%) rotate(45deg);
+    transition: border-right-color .3s, border-bottom-color .3s;
+
+    @media (min-width:992px) {
+      right: 1.5rem;
+    }
+  }
+
+  &[aria-expanded="true"] {
+    &:after {
+      transform: translateY(-25%) rotate(-135deg);
+    }
+  }
+
+  &:hover {
+    &:after {
+      border-right-color: $dark;
+      border-bottom-color: $dark;
+    }
+  }
+}
+
+@mixin colour-variant ($colour-name, $colour-value) {
+  .btn-#{$colour-name} {
+    border-color: $colour-value;
+    background-color: $colour-value;
+    color: color-yiq($colour-value, $dark, #fff, 150);
+
+    &:not(.disabled):not([disabled])
+    {
+      &:hover,
+      &:focus,
+      &:active {
+        background-color: darken($colour-value, 9%);
+        border-color: $colour-value;
+        color: color-yiq(darken($colour-value, 9%), $dark, #fff, 150);
+      }
+    }
+
+    &[disabled],
+    &.disabled {
+      &:hover,
+      &:focus,
+      &:active {
+        color: color-yiq($colour-value, $dark, #fff, 150);
+      }
+    }
+
+    // &:not([class*="font-weight-"]) {
+    //   font-weight: 400;
+    // }
+  }
+
+  .btn-outline-#{$colour-name} {
+    border-color: $colour-value;
+    background-color: transparent;
+    color: color-yiq($colour-value, $dark, $colour-value, 150);
+
+    &:not(.disabled):not([disabled])
+    {
+      &:hover,
+      &:focus,
+      &:active {
+        background-color: $colour-value;
+        color: color-yiq($colour-value, $dark, #fff, 150);
+      }
+    }
+
+    &:not([class*="font-weight-"]) {
+      font-weight: 400;
+    }
+  }
+
+  .bg-#{$colour-name} {
+    background-color: $colour-value !important;
+  }
+
+  .bg-hover-#{$colour-name} {
+    &:not(.disabled):not([disabled])
+    {
+      &:hover,
+      &:focus,
+      &:active {
+        background-color: $colour-value !important;
+      }
+    }
+  }
+
+  .border-#{$colour-name} {
+    border-color: $colour-value !important;
+  }
+
+  .border-hover-#{$colour-name} {
+    &:hover,
+    &:focus,
+    &:active {
+      border-color: $colour-value !important;
+    }
+  }
+
+  .text-#{$colour-name} {
+    color: $colour-value !important;
+  }
+
+  .text-hover-#{$colour-name} {
+    &:hover,
+    &:focus,
+    &:active {
+      color: $colour-value !important;
+    }
+  }
+
+  .navbar {
+    &.#{$colour-name} {
+      background-color: #fff;
+      .navbar-toggle {
+        // border-color: $dark;
+
+        &:hover,
+        &:focus {
+          background-color: $colour-value;
+          .icon-bar {
+            background-color: color-yiq($colour-value, $dark, #fff, 150);
+          }
+        }
+
+        // .icon-bar {
+        //   background-color: $colour-value;
+        // }
+      }
+      .navbar-nav {
+        li {
+          a {
+            color: $dark;
+          }
+          &.active {
+            a {
+              background-color: $colour-value;
+              color: color-yiq($colour-value, $dark, #fff, 150);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .form-radio-circle {
+    &.#{$colour-name} {
+      .form-check-input {
+        // ~ .form-check-label {
+        //   &::before {
+        //     border-color: $colour-value;
+        //   }
+        // }
+        
+        &:checked {
+        ~ .form-check-label {
+            // &::before {
+            //   border-color: adjust-color($colour-value, $lightness:-10%);
+            //  }
+            &::after {
+              background-color: $colour-value;
+            }
+          }
+        }
+      }
+
+    }
+  }
+
+  .form-check-circle {
+    &.#{$colour-name} {
+      .form-check-input {
+        // ~ .form-check-label {
+        //   &::before {
+        //     border-color: $colour-value;
+        //   }
+        // }
+        
+        &:checked {
+          ~ .form-check-label {
+            // &::before {
+            //   border-color: adjust-color($colour-value, $lightness:-10%);
+            //  }
+            &::after {
+              border-color: $colour-value;
+            }
+          }
+        }
+      }
+
+      &.invert {
+        .form-check-input {
+          &:checked {
+            ~ .form-check-label {
+              &::before {
+                background-color: $colour-value;
+              }
+              &::after {
+                border-color: color-yiq($colour-value, $dark, #fff, 150);;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .form-check-switch {
+
+    &.#{$colour-name} {
+      .form-check-input {
+        //~ .form-check-label {
+          // &::before {
+            // border-color: $colour-value;
+            // box-shadow: inset 0 0 .2rem 0 rgba($colour-value, .333);
+          // }
+        // }
+        &:not(:checked) {
+          ~ .form-check-label {
+            // &::before {
+            //   background-color: rgba($colour-value, .1);
+            // }
+            &::after {
+              background-color: $colour-value;
+            }
+          }
+        }
+        &:checked {
+          ~ .form-check-label {
+            &::before {
+              background-color: $colour-value;
+              border-color: $colour-value;
+            }
+            // &::after {
+              // background-color: color-yiq($colour-value, $dark, #fff, 150);
+            // }
+          }
+        }
+      }
+    }
+  }
+
+  .link-#{$colour-name} {
+    a {
+      color: $colour-value;
+    }
+  }
+
+  .active-#{$colour-name} {
+    a:hover,
+    a:focus,
+    a:active,
+    .active {
+      color: $colour-value;
+    }
+  }
+
+  .progress-bar-#{$colour-name} {
+    background-color: $colour-value;
+    color: color-yiq($colour-value, $dark, #fff, 150);
+  }
+
+  .panel-group-#{$colour-name} {
+    .panel {
+      &:not(:last-of-type) {
+        border-bottom-color: $colour-value;
+      }
+    }
+  }
+
+  .tabs-#{$colour-name} {
+    .nav-tabs {
+      border-bottom: none;
+
+      > li 
+      {
+        margin-bottom: 0;
+
+        > a {
+          margin-bottom: 2px;
+          border-radius: 0;
+          border-style: none;
+          background-color: rgba($colour-value, .333);
+          color: color-yiq(rgba($colour-value, .333), $dark, #fff, 150);
+        }
+
+        &:hover,
+        &.active {
+          a {
+            color: color-yiq($colour-value, $dark, #fff, 150);
+            background-color: $colour-value;
+            border-style: none;
+          }
+        }
+
+        &.active {
+          a {
+            font-weight: bold;
+          }
+        }
+      }
+    }
+  }
+}
