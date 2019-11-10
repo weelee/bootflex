@@ -275,14 +275,6 @@ b, strong, .bold, .font-weight-bold {
   }
 }
 
-.stroke-mineshaft svg {
-  stroke: $mineshaft;
-}
-
-.stroke-hover-dark:hover svg {
-  stroke: $dark;
-}
-
 .text-white-05 {
   color: rgba(#fff, .5);
 }

@@ -11,6 +11,7 @@
     <title>Pulse</title>
     <link rel="stylesheet" href="/css/bootflex.css" />
     <link rel="stylesheet" href="/css/mbb.css" />
+    <link rel="stylesheet" href="/css/pulse.css" />
     <script src="/js/pulse.js"></script>
   </head>
 
@@ -152,8 +153,8 @@
           <!-- /Upload Your Documents-->
 
           <!-- View Required Documents: -->
-          <div class="py-4 bg-light">
-            <div class="container max-w-lg">
+          <div class="">
+            <div class="container max-w-lg py-3 pl-4 bg-light rounded-xs-2">
 
               <div
                 class="dropdown-caret cursor-pointer"
@@ -265,10 +266,14 @@
                         <input type="file" name="doc[]" class="form-control flex-grow-1" accept=".jpg,.jpeg,.png,.gif" required>
                         <button 
                           type="button"
-                          class="pl-3 cursor-pointer focus-none border-0 bg-transparent text-medium text-hover-mineshaft"
-                          aria-function="remove"
+                          class="pl-3 cursor-pointer focus-none border-0 bg-transparent text-medium stroke-medium stroke-hover-mineshaft"
+                          data-function="remove-element"
+                          aria-controls=".form-group-addMoreDocument"
                         >
-                          <h3 class="my-0">&times;</h3>
+                          <svg class="mr-2" style="width:1.5em; height:1.5em;" viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="45" fill="none" stroke-width="7.5"></circle>
+                            <line x1="32.5" y1="50" x2="67.5" y2="50" stroke-width="10"></line>
+                          </svg>
                         </button>
                       </div>
                       
@@ -280,7 +285,7 @@
                 <div class="my-3">
                   <button 
                     type="button" 
-                    class="focus-none border-0 bg-transparent text-mineshaft text-hover-dark stroke-mineshaft stroke-hover-dark"
+                    class="focus-none border-0 bg-transparent text-medium text-hover-mineshaft stroke-medium stroke-hover-mineshaft"
                     data-function="addMoreDocument"
                     aria-source=".form-group-addMoreDocument"
                     aria-appendto="#group-addMoreDocument"

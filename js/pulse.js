@@ -35,7 +35,8 @@ var setupCollapse = function () {
       toggle.addEventListener (
         'click', 
         function (e) {
-          toggleTarget (toggle);
+          var clicked = e.currentTarget;
+          toggleTarget (clicked);
         }
       );
       toggleTarget (toggle, true);
@@ -54,6 +55,7 @@ function doAddMoreDocument (buttonAdd) {
     var selectorPlacement = buttonAdd.getAttribute ('aria-appendto');
     var placement = document.querySelector (selectorPlacement);
     placement.appendChild (source);
+    setupRemoveElement ();
   }
 }
 
@@ -76,16 +78,46 @@ var setupAddMoreDocument = function () {
       buttonAdd.addEventListener (
         'click',
         function (e) {
-          doAddMoreDocument (buttonAdd);
+          var button = e.currentTarget;
+          doAddMoreDocument (button);
         }
       );
+      buttonAdd.classList.add ("-aria-addMoreDocument-done-");
     }
   );
 
 };
 /* /Vanilla Add Add Document */
 
+
+/* Remove Element: */
+function doRemoveElement (buttonRemove) {
+  var selectorElement = buttonRemove.getAttribute ('aria-controls');
+  var element = buttonRemove.closest (selectorElement);
+  element.parentNode.removeChild (element);
+}
+
+var setupRemoveElement = function () {
+  var buttonsRemove = document.querySelectorAll ('[data-function="remove-element"]');
+  buttonsRemove.forEach (
+    function (buttonRemove) {
+      if (buttonRemove.classList.contains ("-aria-remove-element-done-")) { return; }
+      buttonRemove.addEventListener (
+        'click',
+        function (e) {
+          var button = e.currentTarget;
+          doRemoveElement (button);
+        }
+      );
+      buttonRemove.classList.add ("-aria-remove-element-done-");
+    }
+  );
+};
+/* /Remove Element */
+
+
 document.addEventListener("DOMContentLoaded", function() {
    setupCollapse ();
    setupAddMoreDocument ();
+   setupRemoveElement ();
 });
