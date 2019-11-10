@@ -118,7 +118,31 @@ var setupRemoveElement = function () {
 /* /Remove Element */
 
 
+/* Size reference: */
+function doSizeRef () {
+  var elementsSpacer = document.querySelectorAll ('[aria-sizeref]');
+  elementsSpacer.forEach (
+    function (elementSpacer) {
+      var selectorRef = elementSpacer.getAttribute ('aria-sizeref');
+      var ref = document.querySelector (selectorRef);
+      var refbb = ref.getBoundingClientRect ();
+      elementSpacer.style.height = refbb.height + "px";
+    }
+  );
+}
+
+var setupSizeRef = function () {
+  window.onresize = function () {
+    doSizeRef ();
+  }
+
+  doSizeRef ();
+};
+/* /Size reference */
+
+
 document.addEventListener("DOMContentLoaded", function() {
+   setupSizeRef ();
    setupCollapse ();
    setupAddMoreDocument ();
    setupRemoveElement ();

@@ -550,4 +550,10 @@ b, strong, .bold, .font-weight-bold {
   @include caret();
 }
 
+.m2u-header {
+  &.scroll {
+    background-color: $gold;
+  }
+}
+
 @import "./icomoon.scss";

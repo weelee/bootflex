@@ -17,8 +17,9 @@
 
   <body>
     <div class="d-flex flex-column w-100 min-h-100 position-absolute">
-      <div class="flex-grow-0">
-        <div class="bg-gold py-3 px-4 shadow">
+      <div class="flex-grow-0 position-relative z-1">
+
+        <div id="element-header" class="m2u-header scroll bg-gold py-3 px-4 shadow position-fixed w-100">
           <div
             class="container max-w-lg d-flex justify-content-center justify-content-md-start"
           >
@@ -96,9 +97,10 @@
             </a>
           </div>
         </div>
+        <div class="element-spacer" aria-sizeref="#element-header"></div>
       </div>
 
-      <div class="flex-grow-1 d-flex flex-column">
+      <div class="flex-grow-1 d-flex flex-column position-relative z-0">
         <noscript>
           <div class="container">
             <div class="my-5 text-center">
@@ -157,7 +159,7 @@
             <div class="container max-w-lg py-3 pl-xs-4 bg-light rounded-xs-2">
 
               <div
-                class="dropdown-caret cursor-pointer mr-n2"
+                class="dropdown-caret cursor-pointer mr-n2 mr-sm-n3"
                 data-toggle="collapse"
                 href="#requiredocs"
                 aria-expanded="false"
