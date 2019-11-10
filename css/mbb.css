@@ -1336,6 +1336,9 @@ b, strong, .bold, .font-weight-bold {
     border-right-color: #171717;
     border-bottom-color: #171717; }
 
+.m2u-header.scroll {
+  background-color: #FFC83D; }
+
 @font-face {
   font-family: "icomoon";
   src: url("/fonts/icomoon.eot?") format("eot"), url("/fonts/icomoon.woff2") format("woff2"), url("/fonts/icomoon.woff") format("woff"), url("/fonts/icomoon.ttf") format("truetype"), url('/fonts/icomoon.svg#str-replace(icomoon, " ", "_")') format("svg"); }
