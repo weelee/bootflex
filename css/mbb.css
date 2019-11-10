@@ -1333,6 +1333,29 @@ b, strong, .bold, .font-weight-bold {
 .m2u-header.scroll {
   background-color: #FFC83D; }
 
+.btn-group-action {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; }
+  .btn-group-action .btn-col {
+    flex-grow: 1;
+    flex-shrink: 0; }
+    @media (min-width: 576px) {
+      .btn-group-action .btn-col {
+        padding-right: 15px;
+        padding-left: 15px;
+        flex-grow: 0;
+        flex-shrink: 1; } }
+    @media (max-width: 575px) {
+      .btn-group-action .btn-col .btn {
+        display: block;
+        width: 100%;
+        border-radius: 0; } }
+  .container .btn-group-action,
+  .container-fluid .btn-group-action {
+    margin-right: -15px;
+    margin-left: -15px; }
+
 @font-face {
   font-family: "icomoon";
   src: url("/fonts/icomoon.eot?") format("eot"), url("/fonts/icomoon.woff2") format("woff2"), url("/fonts/icomoon.woff") format("woff"), url("/fonts/icomoon.ttf") format("truetype"), url('/fonts/icomoon.svg#str-replace(icomoon, " ", "_")') format("svg"); }
