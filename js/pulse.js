@@ -55,7 +55,6 @@ function doAddMoreDocument (buttonAdd) {
     var selectorPlacement = buttonAdd.getAttribute ('aria-appendto');
     var placement = document.querySelector (selectorPlacement);
     placement.appendChild (source);
-    setupRemoveElement ();
   }
 }
 
@@ -64,6 +63,8 @@ function getAddMoreSource (buttonAdd) {
   var sources = document.querySelectorAll (selectorSource);
   if (sources.length > 0) {
     var source = sources[sources.length - 1].cloneNode (true);
+    var buttonRemove = source.querySelector ('[data-function="remove-element"]');
+    buttonRemove.style.display = "";
     _storage_addMoreDocument.push (source);
     buttonAdd.setAttribute ('_storage_addMoreDocument', _storage_addMoreDocument.length - 1);
   }
@@ -80,6 +81,7 @@ var setupAddMoreDocument = function () {
         function (e) {
           var button = e.currentTarget;
           doAddMoreDocument (button);
+          setupRemoveElement ();
         }
       );
       buttonAdd.classList.add ("-aria-addMoreDocument-done-");
