@@ -6,11 +6,13 @@
 .btn-group,
 .btn-group-vertical {
   position: relative;
-  display: inline-block;
+  display: inline-flex;
   vertical-align: middle; // match .btn alignment given font-size hack above
+
   > .btn {
     position: relative;
-    float: left;
+    flex: 1 1 auto;
+
     // Bring the "active" button to the front
     &:hover,
     &:focus,
@@ -33,18 +35,26 @@
 
 // Optional: Group multiple button groups together for a toolbar
 .btn-toolbar {
-  margin-left: -5px; // Offset the first child's margin
-  @include clearfix;
+  // margin-left: -5px; // Offset the first child's margin
+  // @include clearfix;
 
-  .btn,
-  .btn-group,
+  // .btn,
+  // .btn-group,
+  // .input-group {
+  //   float: left;
+  // }
+  // > .btn,
+  // > .btn-group,
+  // > .input-group {
+  //   margin-left: 5px;
+  // }
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+
   .input-group {
-    float: left;
-  }
-  > .btn,
-  > .btn-group,
-  > .input-group {
-    margin-left: 5px;
+    width: auto;
   }
 }
 
@@ -66,9 +76,9 @@
 }
 
 // Custom edits for including btn-groups within btn-groups (useful for including dropdown buttons within a btn-group)
-.btn-group > .btn-group {
-  float: left;
-}
+// .btn-group > .btn-group {
+//   float: left;
+// }
 .btn-group > .btn-group:not(:first-child):not(:last-child) > .btn {
   border-radius: 0;
 }
@@ -142,22 +152,26 @@
 // ----------------------
 
 .btn-group-vertical {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+
   > .btn,
   > .btn-group,
   > .btn-group > .btn {
-    display: block;
-    float: none;
+    // display: block;
+    // float: none;
     width: 100%;
     max-width: 100%;
   }
 
   // Clear floats so dropdown menus can be properly placed
-  > .btn-group {
-    @include clearfix;
-    > .btn {
-      float: none;
-    }
-  }
+  // > .btn-group {
+  //   @include clearfix;
+  //   > .btn {
+  //     float: none;
+  //   }
+  // }
 
   > .btn + .btn,
   > .btn + .btn-group,
