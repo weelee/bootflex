@@ -285,6 +285,18 @@
     }
   }
 
+  .form-check-image {
+    &.#{$colour-name} {
+      .form-check-input {
+        &:checked {
+          ~ .form-check-label {
+            background-color: $colour-value;
+          }
+        }
+      }
+    }
+  }
+
   .link-#{$colour-name} {
     a {
       color: $colour-value;
