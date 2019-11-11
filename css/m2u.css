@@ -298,6 +298,33 @@ b, strong, .bold, .font-weight-bold {
     .tabs-dark .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-dark polygon,
+.fill-dark circle,
+.fill-dark rect,
+.fill-dark ellipse {
+  fill: #171717; }
+
+.fill-hover-dark:hover polygon,
+.fill-hover-dark:hover circle,
+.fill-hover-dark:hover rect,
+.fill-hover-dark:hover ellipse, .fill-hover-dark:focus polygon,
+.fill-hover-dark:focus circle,
+.fill-hover-dark:focus rect,
+.fill-hover-dark:focus ellipse, .fill-hover-dark:active polygon,
+.fill-hover-dark:active circle,
+.fill-hover-dark:active rect,
+.fill-hover-dark:active ellipse, .fill-hover-dark.active polygon,
+.fill-hover-dark.active circle,
+.fill-hover-dark.active rect,
+.fill-hover-dark.active ellipse {
+  fill: #171717; }
+
+.stroke-dark {
+  stroke: #171717; }
+
+.stroke-hover-dark:hover, .stroke-hover-dark:focus, .stroke-hover-dark:active, .stroke-hover-dark.active {
+  stroke: #171717; }
+
 .btn-mineshaft {
   border-color: #373737;
   background-color: #373737;
@@ -398,6 +425,33 @@ b, strong, .bold, .font-weight-bold {
       border-style: none; }
     .tabs-mineshaft .nav-tabs > li.active a {
       font-weight: bold; }
+
+.fill-mineshaft polygon,
+.fill-mineshaft circle,
+.fill-mineshaft rect,
+.fill-mineshaft ellipse {
+  fill: #373737; }
+
+.fill-hover-mineshaft:hover polygon,
+.fill-hover-mineshaft:hover circle,
+.fill-hover-mineshaft:hover rect,
+.fill-hover-mineshaft:hover ellipse, .fill-hover-mineshaft:focus polygon,
+.fill-hover-mineshaft:focus circle,
+.fill-hover-mineshaft:focus rect,
+.fill-hover-mineshaft:focus ellipse, .fill-hover-mineshaft:active polygon,
+.fill-hover-mineshaft:active circle,
+.fill-hover-mineshaft:active rect,
+.fill-hover-mineshaft:active ellipse, .fill-hover-mineshaft.active polygon,
+.fill-hover-mineshaft.active circle,
+.fill-hover-mineshaft.active rect,
+.fill-hover-mineshaft.active ellipse {
+  fill: #373737; }
+
+.stroke-mineshaft {
+  stroke: #373737; }
+
+.stroke-hover-mineshaft:hover, .stroke-hover-mineshaft:focus, .stroke-hover-mineshaft:active, .stroke-hover-mineshaft.active {
+  stroke: #373737; }
 
 .btn-medium {
   border-color: #9d9d9d;
@@ -500,6 +554,33 @@ b, strong, .bold, .font-weight-bold {
     .tabs-medium .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-medium polygon,
+.fill-medium circle,
+.fill-medium rect,
+.fill-medium ellipse {
+  fill: #9d9d9d; }
+
+.fill-hover-medium:hover polygon,
+.fill-hover-medium:hover circle,
+.fill-hover-medium:hover rect,
+.fill-hover-medium:hover ellipse, .fill-hover-medium:focus polygon,
+.fill-hover-medium:focus circle,
+.fill-hover-medium:focus rect,
+.fill-hover-medium:focus ellipse, .fill-hover-medium:active polygon,
+.fill-hover-medium:active circle,
+.fill-hover-medium:active rect,
+.fill-hover-medium:active ellipse, .fill-hover-medium.active polygon,
+.fill-hover-medium.active circle,
+.fill-hover-medium.active rect,
+.fill-hover-medium.active ellipse {
+  fill: #9d9d9d; }
+
+.stroke-medium {
+  stroke: #9d9d9d; }
+
+.stroke-hover-medium:hover, .stroke-hover-medium:focus, .stroke-hover-medium:active, .stroke-hover-medium.active {
+  stroke: #9d9d9d; }
+
 .btn-light {
   border-color: #d7d7d7;
   background-color: #d7d7d7;
@@ -600,6 +681,33 @@ b, strong, .bold, .font-weight-bold {
       border-style: none; }
     .tabs-light .nav-tabs > li.active a {
       font-weight: bold; }
+
+.fill-light polygon,
+.fill-light circle,
+.fill-light rect,
+.fill-light ellipse {
+  fill: #d7d7d7; }
+
+.fill-hover-light:hover polygon,
+.fill-hover-light:hover circle,
+.fill-hover-light:hover rect,
+.fill-hover-light:hover ellipse, .fill-hover-light:focus polygon,
+.fill-hover-light:focus circle,
+.fill-hover-light:focus rect,
+.fill-hover-light:focus ellipse, .fill-hover-light:active polygon,
+.fill-hover-light:active circle,
+.fill-hover-light:active rect,
+.fill-hover-light:active ellipse, .fill-hover-light.active polygon,
+.fill-hover-light.active circle,
+.fill-hover-light.active rect,
+.fill-hover-light.active ellipse {
+  fill: #d7d7d7; }
+
+.stroke-light {
+  stroke: #d7d7d7; }
+
+.stroke-hover-light:hover, .stroke-hover-light:focus, .stroke-hover-light:active, .stroke-hover-light.active {
+  stroke: #d7d7d7; }
 
 .btn-wildsand {
   border-color: #F5F5F5;
@@ -702,6 +810,33 @@ b, strong, .bold, .font-weight-bold {
     .tabs-wildsand .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-wildsand polygon,
+.fill-wildsand circle,
+.fill-wildsand rect,
+.fill-wildsand ellipse {
+  fill: #F5F5F5; }
+
+.fill-hover-wildsand:hover polygon,
+.fill-hover-wildsand:hover circle,
+.fill-hover-wildsand:hover rect,
+.fill-hover-wildsand:hover ellipse, .fill-hover-wildsand:focus polygon,
+.fill-hover-wildsand:focus circle,
+.fill-hover-wildsand:focus rect,
+.fill-hover-wildsand:focus ellipse, .fill-hover-wildsand:active polygon,
+.fill-hover-wildsand:active circle,
+.fill-hover-wildsand:active rect,
+.fill-hover-wildsand:active ellipse, .fill-hover-wildsand.active polygon,
+.fill-hover-wildsand.active circle,
+.fill-hover-wildsand.active rect,
+.fill-hover-wildsand.active ellipse {
+  fill: #F5F5F5; }
+
+.stroke-wildsand {
+  stroke: #F5F5F5; }
+
+.stroke-hover-wildsand:hover, .stroke-hover-wildsand:focus, .stroke-hover-wildsand:active, .stroke-hover-wildsand.active {
+  stroke: #F5F5F5; }
+
 .btn-white {
   border-color: #fff;
   background-color: #fff;
@@ -802,6 +937,33 @@ b, strong, .bold, .font-weight-bold {
       border-style: none; }
     .tabs-white .nav-tabs > li.active a {
       font-weight: bold; }
+
+.fill-white polygon,
+.fill-white circle,
+.fill-white rect,
+.fill-white ellipse {
+  fill: #fff; }
+
+.fill-hover-white:hover polygon,
+.fill-hover-white:hover circle,
+.fill-hover-white:hover rect,
+.fill-hover-white:hover ellipse, .fill-hover-white:focus polygon,
+.fill-hover-white:focus circle,
+.fill-hover-white:focus rect,
+.fill-hover-white:focus ellipse, .fill-hover-white:active polygon,
+.fill-hover-white:active circle,
+.fill-hover-white:active rect,
+.fill-hover-white:active ellipse, .fill-hover-white.active polygon,
+.fill-hover-white.active circle,
+.fill-hover-white.active rect,
+.fill-hover-white.active ellipse {
+  fill: #fff; }
+
+.stroke-white {
+  stroke: #fff; }
+
+.stroke-hover-white:hover, .stroke-hover-white:focus, .stroke-hover-white:active, .stroke-hover-white.active {
+  stroke: #fff; }
 
 .btn-green {
   border-color: #389a63;
@@ -904,6 +1066,33 @@ b, strong, .bold, .font-weight-bold {
     .tabs-green .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-green polygon,
+.fill-green circle,
+.fill-green rect,
+.fill-green ellipse {
+  fill: #389a63; }
+
+.fill-hover-green:hover polygon,
+.fill-hover-green:hover circle,
+.fill-hover-green:hover rect,
+.fill-hover-green:hover ellipse, .fill-hover-green:focus polygon,
+.fill-hover-green:focus circle,
+.fill-hover-green:focus rect,
+.fill-hover-green:focus ellipse, .fill-hover-green:active polygon,
+.fill-hover-green:active circle,
+.fill-hover-green:active rect,
+.fill-hover-green:active ellipse, .fill-hover-green.active polygon,
+.fill-hover-green.active circle,
+.fill-hover-green.active rect,
+.fill-hover-green.active ellipse {
+  fill: #389a63; }
+
+.stroke-green {
+  stroke: #389a63; }
+
+.stroke-hover-green:hover, .stroke-hover-green:focus, .stroke-hover-green:active, .stroke-hover-green.active {
+  stroke: #389a63; }
+
 .btn-turquoise {
   border-color: #87ced3;
   background-color: #87ced3;
@@ -1005,6 +1194,33 @@ b, strong, .bold, .font-weight-bold {
     .tabs-turquoise .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-turquoise polygon,
+.fill-turquoise circle,
+.fill-turquoise rect,
+.fill-turquoise ellipse {
+  fill: #87ced3; }
+
+.fill-hover-turquoise:hover polygon,
+.fill-hover-turquoise:hover circle,
+.fill-hover-turquoise:hover rect,
+.fill-hover-turquoise:hover ellipse, .fill-hover-turquoise:focus polygon,
+.fill-hover-turquoise:focus circle,
+.fill-hover-turquoise:focus rect,
+.fill-hover-turquoise:focus ellipse, .fill-hover-turquoise:active polygon,
+.fill-hover-turquoise:active circle,
+.fill-hover-turquoise:active rect,
+.fill-hover-turquoise:active ellipse, .fill-hover-turquoise.active polygon,
+.fill-hover-turquoise.active circle,
+.fill-hover-turquoise.active rect,
+.fill-hover-turquoise.active ellipse {
+  fill: #87ced3; }
+
+.stroke-turquoise {
+  stroke: #87ced3; }
+
+.stroke-hover-turquoise:hover, .stroke-hover-turquoise:focus, .stroke-hover-turquoise:active, .stroke-hover-turquoise.active {
+  stroke: #87ced3; }
+
 .btn-gold {
   border-color: #FFC83D;
   background-color: #FFC83D;
@@ -1105,6 +1321,33 @@ b, strong, .bold, .font-weight-bold {
       border-style: none; }
     .tabs-gold .nav-tabs > li.active a {
       font-weight: bold; }
+
+.fill-gold polygon,
+.fill-gold circle,
+.fill-gold rect,
+.fill-gold ellipse {
+  fill: #FFC83D; }
+
+.fill-hover-gold:hover polygon,
+.fill-hover-gold:hover circle,
+.fill-hover-gold:hover rect,
+.fill-hover-gold:hover ellipse, .fill-hover-gold:focus polygon,
+.fill-hover-gold:focus circle,
+.fill-hover-gold:focus rect,
+.fill-hover-gold:focus ellipse, .fill-hover-gold:active polygon,
+.fill-hover-gold:active circle,
+.fill-hover-gold:active rect,
+.fill-hover-gold:active ellipse, .fill-hover-gold.active polygon,
+.fill-hover-gold.active circle,
+.fill-hover-gold.active rect,
+.fill-hover-gold.active ellipse {
+  fill: #FFC83D; }
+
+.stroke-gold {
+  stroke: #FFC83D; }
+
+.stroke-hover-gold:hover, .stroke-hover-gold:focus, .stroke-hover-gold:active, .stroke-hover-gold.active {
+  stroke: #FFC83D; }
 
 .bg-white-03 {
   background-color: rgba(255, 255, 255, 0.3); }
@@ -1332,29 +1575,6 @@ b, strong, .bold, .font-weight-bold {
 
 .m2u-header.scroll {
   background-color: #FFC83D; }
-
-.btn-group-action {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center; }
-  .btn-group-action .btn-col {
-    flex-grow: 1;
-    flex-shrink: 0; }
-    @media (min-width: 576px) {
-      .btn-group-action .btn-col {
-        padding-right: 15px;
-        padding-left: 15px;
-        flex-grow: 0;
-        flex-shrink: 1; } }
-    @media (max-width: 575px) {
-      .btn-group-action .btn-col .btn {
-        display: block;
-        width: 100%;
-        border-radius: 0; } }
-  .container .btn-group-action,
-  .container-fluid .btn-group-action {
-    margin-right: -15px;
-    margin-left: -15px; }
 
 @font-face {
   font-family: "icomoon";

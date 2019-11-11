@@ -10,7 +10,7 @@
     <link rel="manifest" href="manifest.json" />
     <title>Pulse</title>
     <link rel="stylesheet" href="/css/bootflex.css" />
-    <link rel="stylesheet" href="/css/mbb.css" />
+    <link rel="stylesheet" href="/css/m2u.css" />
     <link rel="stylesheet" href="/css/pulse.css" />
     <script src="/js/pulse.js"></script>
   </head>
@@ -304,34 +304,16 @@
 
                 <div>&nbsp;</div>
 
-                <!-- normal button layout: -->
-                <div class="row">
-                  <div class="col-xs-6 text-right flex-shrink-1">
-                    <button type="button" class="w-100 w-xm-auto font-size-09 btn btn-outline-medium text-hover-white hover-anim-circle py-2 px-xm-4">Upload Later</button>
+                <!-- custom row and column for smaller space betwen buttons on phones:-->
+                <div class="d-flex flex-nowrap mx-n2 mx-xm-n3">
+                  <div class="col-xs px-2 px-xm-3 text-right">
+                    <button type="button" class="font-size-09 btn btn-outline-medium text-hover-white hover-anim-circle py-2 px-xm-4">Upload Later</button>
                   </div>
-                  <div class="col-xs-6 text-left flex-shrink-1">
-                    <button type="submit" class="w-100 w-xm-auto font-size-09 btn btn-green hover-anim-circle py-2 px-xm-4">Upload Now</button>
+                  <div class="col-xs px-2 px-xm-3 text-left">
+                    <button type="submit" class="font-size-09 btn btn-green hover-anim-circle py-2 px-xm-4">Upload Now</button>
                   </div>
                 </div>
-                <!-- /normal button layout -->
-
-                <!-- button group layout: -->
-                <!--div class="btn-group w-100 w-xm-auto justify-content-center">
-                  <button type="button" class="font-size-09 btn btn-outline-medium text-hover-white hover-anim-circle py-2 px-xm-4">Upload Later</button>
-                  <button type="submit" class="font-size-09 btn btn-green hover-anim-circle py-2 px-xm-4">Upload Now</button>
-                </div-->
-                <!-- /button group layout -->
-
-                <!-- Mobile App style button layout: -->
-                <!--div class="btn-group-action">
-                  <div class="btn-col">
-                    <button type="button" class="font-size-09 btn btn-outline-medium text-hover-white hover-anim-circle py-3 py-xm-2 px-xm-4">Upload Later</button>
-                  </div>
-                  <div class="btn-col">
-                    <button type="submit" class="font-size-09 btn btn-green hover-anim-circle py-3 py-xm-2 px-xm-4">Upload Now</button>
-                  </div>
-                </div-->
-                <!-- /Mobile App style button layout -->
+                <!-- /custom row and column for smaller space betwen buttons on phones-->
 
               </form>
             </div>

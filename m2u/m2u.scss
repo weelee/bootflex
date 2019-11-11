@@ -556,38 +556,4 @@ b, strong, .bold, .font-weight-bold {
   }
 }
 
-.btn-group-action {
-
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-
-  .btn-col {
-    flex-grow: 1;
-    flex-shrink: 0;
-
-    @media (min-width:576px) {
-      padding-right: 15px;
-      padding-left: 15px;
-      flex-grow: 0;
-      flex-shrink: 1;
-    }
-
-    .btn {
-      @media (max-width:575px) {
-        display: block;
-        width: 100%;
-        border-radius: 0;
-      }
-    }
-  }
-
-  .container &,
-  .container-fluid & {
-    margin-right: -15px;
-    margin-left: -15px;
-  }
-
-}
-
 @import "./icomoon.scss";

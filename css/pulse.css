@@ -1,11 +1,3 @@
-.stroke-medium svg {
-  stroke: #9d9d9d;
-}
-
-.stroke-hover-mineshaft:hover svg {
-  stroke: #373737;
-}
-
 @media (min-width:576px) {
   .rounded-xs-2 {
     border-radius: .5rem;

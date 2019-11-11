@@ -1,0 +1,108 @@
+@mixin font-face($name, $path, $weight: null, $style: null, $exts: eot woff2 woff ttf svg) {
+	$src: null;
+
+	$extmods: (
+		eot: "?",
+		svg: "#" + str-replace($name, " ", "_")
+	);
+
+	$formats: (
+		otf: "opentype",
+		ttf: "truetype"
+	);
+
+	@each $ext in $exts {
+		$extmod: if(map-has-key($extmods, $ext), $ext + map-get($extmods, $ext), $ext);
+		$format: if(map-has-key($formats, $ext), map-get($formats, $ext), $ext);
+		$src: append($src, url(quote($path + "." + $extmod)) format(quote($format)), comma);
+	}
+
+	@font-face {
+		font-family: quote($name);
+		font-style: $style;
+		font-weight: $weight;
+		src: $src;
+	}
+}
+
+@include font-face(icomoon, '/fonts/icomoon');
+
+@mixin itericon($name, $content, $baseclass:icon) {
+  .#{$baseclass}.#{$name} {
+    &::before {
+      content: $content;
+    }
+  }
+}
+
+.icon {
+  font-family: 'icomoon' !important;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@include itericon(icon-account, "\e90f");
+@include itericon(icon-add-new, "\e901");
+@include itericon(icon-application, "\e902");
+@include itericon(icon-attachment, "\e903");
+@include itericon(icon-back, "\e904");
+@include itericon(icon-back-2, "\e905");
+@include itericon(icon-back-3, "\e931");
+@include itericon(icon-breadcrumb, "\e926");
+@include itericon(icon-calendar, "\e906");
+@include itericon(icon-cards, "\e934");
+@include itericon(icon-chat, "\e945");
+@include itericon(icon-close, "\e908");
+@include itericon(icon-close-dropdown, "\e909");
+@include itericon(icon-delete, "\e93b");
+@include itericon(icon-down, "\e90a");
+@include itericon(icon-download, "\e90b");
+@include itericon(icon-dropdown, "\e90c");
+@include itericon(icon-edit, "\e949");
+@include itericon(icon-grandfather, "\e94b");
+@include itericon(icon-go, "\e933");
+@include itericon(icon-family, "\e94a");
+@include itericon(icon-insurance, "\e90e");
+@include itericon(icon-loans, "\e93b");
+@include itericon(icon-light-bulb, "\e958");
+@include itericon(icon-location, "\e910");
+@include itericon(icon-location-full, "\e935");
+@include itericon(icon-login-1, "\e911");
+@include itericon(icon-login, "\e951");
+@include itericon(icon-logout, "\e912");
+@include itericon(icon-m2u-solutions, "\e913");
+@include itericon(icon-money-bag, "\e959");
+@include itericon(icon-menu-1, "\e914");
+@include itericon(icon-menu, "\e936");
+@include itericon(icon-mother, "\e94c");
+@include itericon(icon-next, "\e916");
+@include itericon(icon-notice, "\e917");
+@include itericon(icon-open-dropdown, "\e918");
+@include itericon(icon-previous, "\e932");
+@include itericon(icon-plane, "\e955");
+@include itericon(icon-proceed, "\e91a");
+@include itericon(icon-register, "\e924");
+@include itericon(icon-refresh, "\e927");
+@include itericon(icon-safebox, "\e95a");
+@include itericon(icon-search, "\e91c");
+@include itericon(icon-settings, "\e91d");
+@include itericon(icon-stickers, "\e91e");
+@include itericon(icon-son, "\e94d");
+@include itericon(icon-triangle, "\e956");
+@include itericon(icon-tooltip, "\e91f");
+@include itericon(icon-transaction, "\e920");
+@include itericon(icon-up, "\e921");
+@include itericon(icon-upload, "\e93c");
+@include itericon(icon-video, "\e922");
+@include itericon(icon-email, "\e937");
+@include itericon(icon-facebook, "\e938");
+@include itericon(icon-pinterest, "\e939");
+@include itericon(icon-twitter, "\e93a");
+@include itericon(icon-cashback, "\e93e");
+@include itericon(icon-travel, "\e93f");
+@include itericon(icon-lifestyle, "\e93d");
+@include itericon(icon-islamic, "\e940");
+@include itericon(icon-info, "\e954");
+@include itericon(icon-bathroom, "\e95f");
+@include itericon(icon-bedroom, "\e960");
