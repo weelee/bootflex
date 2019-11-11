@@ -291,6 +291,15 @@
         &:checked {
           ~ .form-check-label {
             background-color: $colour-value;
+
+            &::before {
+              background-color: $colour-value;
+            }
+
+            &::after {
+              border-bottom-color: color-yiq($colour-value, $dark, #fff, 150);
+              border-right-color: color-yiq($colour-value, $dark, #fff, 150);
+            }
           }
         }
       }
