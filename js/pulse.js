@@ -1,3 +1,39 @@
+/* https://vanillajstoolkit.com/polyfills/ */
+if (window.NodeList && !NodeList.prototype.forEach) {
+	NodeList.prototype.forEach = function (callback, thisArg) {
+		thisArg = thisArg || window;
+		for (var i = 0; i < this.length; i++) {
+			callback.call(thisArg, this[i], i, this);
+		}
+	};
+}
+
+if (!Array.prototype.forEach) {
+	Array.prototype.forEach = function (callback, thisArg) {
+		thisArg = thisArg || window;
+		for (var i = 0; i < this.length; i++) {
+			callback.call(thisArg, this[i], i, this);
+		}
+	};
+}
+
+if (!Element.prototype.closest) {
+	if (!Element.prototype.matches) {
+		Element.prototype.matches = Element.prototype.msMatchesSelector || Element.prototype.webkitMatchesSelector;
+	}
+	Element.prototype.closest = function (s) {
+		var el = this;
+		var ancestor = this;
+		if (!document.documentElement.contains(el)) return null;
+		do {
+			if (ancestor.matches(s)) return ancestor;
+			ancestor = ancestor.parentElement;
+		} while (ancestor !== null);
+		return null;
+	};
+}
+/* END polyfills */
+
 /* Vanilla JS implementation of BootStrap's .collapse: */
 function toggleTarget (toggle, initial) {
   var expanded = toggle.getAttribute ('aria-expanded');
@@ -7,18 +43,20 @@ function toggleTarget (toggle, initial) {
   var targets = document.querySelectorAll (selectorTarget);
   switch (expanded) {
     case "true":
-      for (var i = 0; i < targets.length; i++) {
-        var target = targets[i];
-        target.classList.add ("in");
-      }
+      targets.forEach (
+        function (target) {
+          target.classList.add ("in");
+        }
+      );     
       break;
 
     case "false":
-        for (var i = 0; i < targets.length; i++) {
-          var target = targets[i];
-          target.classList.remove ("in");
-        }
-          break;
+        targets.forEach (
+          function (target) {
+            target.classList.remove ("in");
+          }
+        );     
+        break;
 
     default:
       break;
@@ -28,17 +66,18 @@ function toggleTarget (toggle, initial) {
 var setupCollapse = function () {
 
   var toggles = document.querySelectorAll ('[data-toggle="collapse"]');
-  for (var i = 0; i < toggles.length; i++) {
-    var toggle = toggles[i];
-    toggle.addEventListener (
-      'click', 
-      function (e) {
-        var clicked = e.currentTarget;
-        toggleTarget (clicked);
-      }
-    );
-    toggleTarget (toggle, true);
-  }
+  toggles.forEach (
+    function (toggle) {
+      toggle.addEventListener (
+        'click', 
+        function (e) {
+          var clicked = e.currentTarget;
+          toggleTarget (clicked);
+        }
+      );
+      toggleTarget (toggle, true);
+    }
+  );
 };
 /* /Vanilla JS implementation of BootStrap's .collapse */
 
@@ -62,7 +101,6 @@ function getAddMoreSource (buttonAdd) {
     var source = sources[sources.length - 1].cloneNode (true);
     var buttonRemove = source.querySelector ('[data-function="remove-element"]');
     buttonRemove.style.display = "";
-    buttonRemove.classList.remove ("-aria-remove-element-done-");
     _storage_addMoreDocument.push (source);
     buttonAdd.setAttribute ('_storage_addMoreDocument', _storage_addMoreDocument.length - 1);
   }
@@ -71,19 +109,21 @@ function getAddMoreSource (buttonAdd) {
 var setupAddMoreDocument = function () {
 
   var buttonsAdd = document.querySelectorAll ('[data-function="addMoreDocument"]');
-  for (var i = 0; i < buttonsAdd.length; i++) {
-    var buttonAdd = buttonsAdd[i];
-    getAddMoreSource (buttonAdd);
-    buttonAdd.addEventListener (
-      'click',
-      function (e) {
-        var button = e.currentTarget;
-        doAddMoreDocument (button);
-        setupRemoveElement ();
-      }
-    );
-    buttonAdd.classList.add ("-aria-addMoreDocument-done-");
-  }
+  buttonsAdd.forEach (
+    function (buttonAdd) {
+      getAddMoreSource (buttonAdd);
+      buttonAdd.addEventListener (
+        'click',
+        function (e) {
+          var button = e.currentTarget;
+          doAddMoreDocument (button);
+          setupRemoveElement ();
+        }
+      );
+      buttonAdd.classList.add ("-aria-addMoreDocument-done-");
+    }
+  );
+
 };
 /* /Vanilla Add Add Document */
 
@@ -97,18 +137,19 @@ function doRemoveElement (buttonRemove) {
 
 var setupRemoveElement = function () {
   var buttonsRemove = document.querySelectorAll ('[data-function="remove-element"]');
-  for (var i = 0; i < buttonsRemove.length; i++) {
-    var buttonRemove = buttonsRemove[i];
-    if (buttonRemove.classList.contains ("-aria-remove-element-done-")) { continue; /* return false; */ }
-    buttonRemove.addEventListener (
-      'click',
-      function (e) {
-        var button = e.currentTarget;
-        doRemoveElement (button);
-      }
-    );
-    buttonRemove.classList.add ("-aria-remove-element-done-");
-  }
+  buttonsRemove.forEach (
+    function (buttonRemove) {
+      if (buttonRemove.classList.contains ("-aria-remove-element-done-")) { return; }
+      buttonRemove.addEventListener (
+        'click',
+        function (e) {
+          var button = e.currentTarget;
+          doRemoveElement (button);
+        }
+      );
+      buttonRemove.classList.add ("-aria-remove-element-done-");
+    }
+  );
 };
 /* /Remove Element */
 
@@ -116,13 +157,14 @@ var setupRemoveElement = function () {
 /* Size reference: */
 function doSizeRef () {
   var elementsSpacer = document.querySelectorAll ('[aria-sizeref]');
-  for (var i = 0; i < elementsSpacer.length; i++) {
-    var elementSpacer = elementsSpacer[i];
-    var selectorRef = elementSpacer.getAttribute ('aria-sizeref');
-    var ref = document.querySelector (selectorRef);
-    var refbb = ref.getBoundingClientRect ();
-    elementSpacer.style.height = refbb.height + "px";
-  }
+  elementsSpacer.forEach (
+    function (elementSpacer) {
+      var selectorRef = elementSpacer.getAttribute ('aria-sizeref');
+      var ref = document.querySelector (selectorRef);
+      var refbb = ref.getBoundingClientRect ();
+      elementSpacer.style.height = refbb.height + "px";
+    }
+  );
 }
 
 var setupSizeRef = function () {
