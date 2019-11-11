@@ -1,0 +1,25 @@
+.m2u-subheader {
+  .btn {
+    border-color: #fff;
+    background-color: transparent;
+    color: #fff;
+
+    &:hover {
+      background-color: #fff;
+      color: $dark;
+    }
+  }
+
+  .dropdown-caret {
+    &:hover {
+      &:after {
+        border-right-color: #fff;
+        border-bottom-color: #fff;
+      }
+    }
+  }
+
+  .element-header {
+    transition: top .5s;
+  }
+}

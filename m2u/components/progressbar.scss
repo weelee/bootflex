@@ -1,0 +1,14 @@
+.progress-bar {
+  &.label-outside {
+    position: relative;
+
+    .progress-label {
+      position: absolute;
+      left: 100%;
+
+      &:not([class*="text-"]) {
+        color: #171717;
+      }
+    }
+  }
+}

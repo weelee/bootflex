@@ -1,0 +1,71 @@
+$size: 2.5rem;
+$base: #9d9d9d;
+
+.form-check-image {
+  position: relative;
+
+  .form-check-input {
+    width: 0;
+    height: 0;
+    opacity: 0;
+    margin-top: 0;
+    margin-left: 0;
+    position: absolute;
+    z-index: -99999;
+
+    &:checked {
+      ~.form-check-label {
+        background-color: $base;
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2);
+
+        &::before {
+          content: "";
+          display: block;
+          position: absolute;
+          z-index: 1;
+          top: -.5rem;
+          right: -.5rem;
+          width: $size;
+          height: $size;
+          border-radius: 99999px;
+          background-color: $base;
+        }
+
+        &::after {
+          content: "";
+          position: absolute;
+          z-index: 1;
+          top: 0.75rem;
+          right: 0;
+          width: $size * .3;
+          height: $size * .5;
+          transform: translate(-50%, -60%) rotate(45deg);
+          border-top-style: none;
+          border-left-style: none;
+          border-bottom-style: solid;
+          border-bottom-width: $size * .125;
+          border-bottom-color: #fff;
+          border-right-style: solid;
+          border-right-width: $size * .125;
+          border-right-color: #fff;
+          transition: border-color .3s;
+        }
+      }
+    }
+
+    &:disabled {
+      ~ .form-check-label {
+        opacity: .5;
+        cursor: not-allowed;
+      }
+    }
+  }
+
+
+  .form-check-label {
+    cursor: pointer;
+    padding: .5rem;
+    position: relative;
+    z-index: 0;
+  }
+}

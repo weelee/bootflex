@@ -1,0 +1,78 @@
+.m2u-header {
+
+  .element-header {
+    color: #fff;
+    background-color: transparent;
+    transition: background-color .3s;
+  
+    a
+    {
+      color: #fff;
+  
+      &:hover,
+      &:focus,
+      &:active,
+      &.active {
+        text-decoration: none;
+        border-top-color: #fff;
+      }
+    }
+  
+    .btn {
+      background-color: transparent;
+      border-style: solid;
+      border-color: #fff;
+      border-width: 1px;
+      color: #fff;
+  
+      &:hover {
+        background-color: $gold;
+        color: $dark;
+        border-color: $gold;
+      }
+    }
+  
+    &.scroll {
+      background-color: $gold;
+      color: $dark;
+  
+      a {
+        color: $dark;
+  
+        &:hover,
+        &:focus,
+        &:active,
+        &.active {
+          color: #fff;
+        }
+      }
+  
+      .btn {
+        border-color: $dark;
+        color: $dark;
+  
+        &:hover {
+          background-color: $dark;
+          color: #fff;
+        }
+      }
+  
+      .nav-links {
+        a {
+          color: #fff;
+          
+          @media (min-width:992px) {
+            color: $dark;
+
+            &:hover,
+            &:focus,
+            &:active,
+            &.active {
+              border-top-color: $dark;
+            }
+          }
+        }
+      }
+    } 
+  }
+}

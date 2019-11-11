@@ -125,6 +125,8 @@ b, strong, .bold, .font-weight-bold {
   line-height: 1.5em;
 }
 
+@import "./components/dropdown.scss";
+
 .appearance-none {
   -webkit-appearance: none;
   -moz-appearance: none;
@@ -254,6 +256,12 @@ b, strong, .bold, .font-weight-bold {
     border-radius: 1rem;
   }
 }
+
+@import "./components/progressbar.scss";
+@import "./components/radiocircle.scss";
+@import "./components/checkboxcircle.scss";
+@import "./components/checkboximage.scss";
+@import "./components/checkboxtoggle.scss";
 
 @include colour-variant (dark, $dark);
 @include colour-variant (mineshaft, $mineshaft);
@@ -550,10 +558,7 @@ b, strong, .bold, .font-weight-bold {
   @include caret();
 }
 
-.m2u-header {
-  &.scroll {
-    background-color: $gold;
-  }
-}
+@import "./components/m2uheader.scss";
+@import "./components/subheader.scss";
 
 @import "./icomoon.scss";

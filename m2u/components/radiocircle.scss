@@ -1,0 +1,107 @@
+$size_small: 1.2rem;
+$size: 1.5rem;
+$base: #9d9d9d;
+$dark: #171717;
+
+.form-horizontal .form-radio-circle {
+  margin-top: .5rem;
+  margin-bottom: .5rem;
+}
+
+.form-radio-circle {
+  position: relative;
+  padding-left: $size * 1.333;
+  margin-right: $size * 1.5;
+
+  .form-check-input {
+    width: 0;
+    height: 0;
+    opacity: 0;
+    margin-top: 0;
+    margin-left: 0;
+    position: absolute;
+    z-index: -99999;
+
+    &:not(:checked) {
+      ~.form-check-label {
+        // &::before {
+        //    border-color: $base;
+        //  }
+        &::after {
+          background-color: transparent;
+        }
+      }
+    }
+
+    &:checked {
+      ~.form-check-label {
+        &::before {
+          border-color: adjust-color($base, $lightness:-33%);
+        }
+        &::after {
+          background-color: $base;
+        }
+      }
+    }
+
+    &:disabled {
+      ~ .form-check-label {
+        opacity: .5;
+        cursor: not-allowed;
+      }
+    }
+  
+  }
+
+  .form-check-label {
+    margin-bottom: 0;
+    cursor: pointer;
+    display: inline-block;
+    vertical-align: baseline;
+    font-weight: inherit;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: $size;
+      height: $size;
+      border-radius: 9999px;
+      border-width: 1px;
+      border-style: solid;
+      border-color: $base;
+      transition: background-color .3s, border-color .3s;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: $size / 2;
+      left: $size / 2;
+      width: $size * .67;
+      height: $size * .67;
+      border-radius: 9999px;
+      transform: translate(-50%, -50%);
+      transition: background-color .3s;
+    }
+  }
+
+  &.small {
+    padding-left: $size_small * 1.333;
+    // margin-right: $size_small * 1.5;
+
+    .form-check-label {
+      &::before {
+        width: $size_small;
+        height: $size_small;
+      }
+      &::after {
+        top: $size_small / 2;
+        left: $size_small / 2;
+        width: $size_small * .6;
+        height: $size_small * .6;
+      }
+    }
+  }
+}

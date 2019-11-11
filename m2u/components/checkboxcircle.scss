@@ -1,0 +1,130 @@
+$size_sm: 1.2rem;
+$size: 1.5rem;
+$base: #9d9d9d;
+
+.form-horizontal .form-check-circle {
+  margin-top: .5rem;
+  margin-bottom: .5rem;
+}
+
+.form-check-circle {
+  position: relative;
+  padding-left: $size * 1.333;
+  margin-right: $size * 1.5;
+
+  .form-check-input {
+    width: 0;
+    height: 0;
+    opacity: 0;
+    margin-top: 0;
+    margin-left: 0;
+    position: absolute;
+    z-index: -99999;
+
+    &:not(:checked) {
+      ~.form-check-label {
+        // &::before {
+        //   border-color: rgba($base, .5);
+        // }
+        &::after {
+          border-color: transparent;
+        }
+      }
+    }
+
+    &:checked {
+      ~.form-check-label {
+        &::before {
+          border-color: adjust-color($base, $lightness:-33%);;
+        }
+        &::after {
+          border-color: $base;
+        }
+      }
+    }
+
+    &:disabled {
+      ~ .form-check-label {
+        opacity: .5;
+        cursor: not-allowed;
+      }
+    }
+  
+  }
+
+  &.invert {
+    .form-check-input {
+      &:checked {
+        ~ .form-check-label {
+          &::before {
+            background-color: $base;
+          }
+          &::after {
+            border-color: #fff;
+          }
+        }
+      }
+    }
+  }
+
+  .form-check-label {
+    margin-bottom: 0;
+    cursor: pointer;
+    display: inline-block;
+    vertical-align: baseline;
+    font-weight: inherit;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: $size;
+      height: $size;
+      border-radius: 99999px;
+      border-width: 1px;
+      border-style: solid;
+      border-color: $base;
+      transition: background-color .3s, border-color .3s;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: $size / 2;
+      left: $size / 2;
+      width: $size * .35;
+      height: $size * .6;
+      transform: translate(-50%, -60%) rotate(45deg);
+      border-top-style: none;
+      border-left-style: none;
+      border-bottom-style: solid;
+      border-bottom-width: $size * .125;
+      border-right-style: solid;
+      border-right-width: $size * .125;
+      transition: border-color .3s;
+    }
+  }
+
+  &.small {
+    padding-left: $size_sm * 1.333;
+    padding-right: $size_sm * 1.5;
+
+    .form-check-label {
+      &::before {
+        width: $size_sm;
+        height: $size_sm;
+      }
+
+      &::after {
+        top: $size_sm / 2;
+        left: $size_sm / 2;
+        width: $size_sm * .35;
+        height: $size_sm * .6;
+        border-bottom-width: $size_sm * .125;
+        border-right-width: $size_sm * .125;
+      }
+    }
+  }
+
+}

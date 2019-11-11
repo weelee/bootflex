@@ -94,6 +94,29 @@ b, strong, .bold, .font-weight-bold {
   font-size: 1rem;
   line-height: 1.5em; }
 
+.m2u-dropdown {
+  position: relative; }
+  .m2u-dropdown.dropdown-caret:after {
+    right: .75rem; }
+  .m2u-dropdown .dropdown-menu {
+    max-height: 90vh;
+    overflow-y: auto;
+    top: 0;
+    width: 100%; }
+    .m2u-dropdown .dropdown-menu a {
+      color: currentColor; }
+  .m2u-dropdown select {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    color: #171717; }
+    @media (min-width: 992px) {
+      .m2u-dropdown select {
+        display: none; } }
+
 .appearance-none {
   -webkit-appearance: none;
   -moz-appearance: none; }
@@ -196,6 +219,259 @@ b, strong, .bold, .font-weight-bold {
   border-radius: 1rem; }
   .progress.rounded-xl .progress-bar {
     border-radius: 1rem; }
+
+.progress-bar.label-outside {
+  position: relative; }
+  .progress-bar.label-outside .progress-label {
+    position: absolute;
+    left: 100%; }
+    .progress-bar.label-outside .progress-label:not([class*="text-"]) {
+      color: #171717; }
+
+.form-horizontal .form-radio-circle {
+  margin-top: .5rem;
+  margin-bottom: .5rem; }
+
+.form-radio-circle {
+  position: relative;
+  padding-left: 1.9995rem;
+  margin-right: 2.25rem; }
+  .form-radio-circle .form-check-input {
+    width: 0;
+    height: 0;
+    opacity: 0;
+    margin-top: 0;
+    margin-left: 0;
+    position: absolute;
+    z-index: -99999; }
+    .form-radio-circle .form-check-input:not(:checked) ~ .form-check-label::after {
+      background-color: transparent; }
+    .form-radio-circle .form-check-input:checked ~ .form-check-label::before {
+      border-color: #494949; }
+    .form-radio-circle .form-check-input:checked ~ .form-check-label::after {
+      background-color: #9d9d9d; }
+    .form-radio-circle .form-check-input:disabled ~ .form-check-label {
+      opacity: .5;
+      cursor: not-allowed; }
+  .form-radio-circle .form-check-label {
+    margin-bottom: 0;
+    cursor: pointer;
+    display: inline-block;
+    vertical-align: baseline;
+    font-weight: inherit; }
+    .form-radio-circle .form-check-label::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: 9999px;
+      border-width: 1px;
+      border-style: solid;
+      border-color: #9d9d9d;
+      transition: background-color .3s, border-color .3s; }
+    .form-radio-circle .form-check-label::after {
+      content: "";
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      width: 1.005rem;
+      height: 1.005rem;
+      border-radius: 9999px;
+      transform: translate(-50%, -50%);
+      transition: background-color .3s; }
+  .form-radio-circle.small {
+    padding-left: 1.5996rem; }
+    .form-radio-circle.small .form-check-label::before {
+      width: 1.2rem;
+      height: 1.2rem; }
+    .form-radio-circle.small .form-check-label::after {
+      top: 0.6rem;
+      left: 0.6rem;
+      width: 0.72rem;
+      height: 0.72rem; }
+
+.form-horizontal .form-check-circle {
+  margin-top: .5rem;
+  margin-bottom: .5rem; }
+
+.form-check-circle {
+  position: relative;
+  padding-left: 1.9995rem;
+  margin-right: 2.25rem; }
+  .form-check-circle .form-check-input {
+    width: 0;
+    height: 0;
+    opacity: 0;
+    margin-top: 0;
+    margin-left: 0;
+    position: absolute;
+    z-index: -99999; }
+    .form-check-circle .form-check-input:not(:checked) ~ .form-check-label::after {
+      border-color: transparent; }
+    .form-check-circle .form-check-input:checked ~ .form-check-label::before {
+      border-color: #494949; }
+    .form-check-circle .form-check-input:checked ~ .form-check-label::after {
+      border-color: #9d9d9d; }
+    .form-check-circle .form-check-input:disabled ~ .form-check-label {
+      opacity: .5;
+      cursor: not-allowed; }
+  .form-check-circle.invert .form-check-input:checked ~ .form-check-label::before {
+    background-color: #9d9d9d; }
+  .form-check-circle.invert .form-check-input:checked ~ .form-check-label::after {
+    border-color: #fff; }
+  .form-check-circle .form-check-label {
+    margin-bottom: 0;
+    cursor: pointer;
+    display: inline-block;
+    vertical-align: baseline;
+    font-weight: inherit; }
+    .form-check-circle .form-check-label::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: 99999px;
+      border-width: 1px;
+      border-style: solid;
+      border-color: #9d9d9d;
+      transition: background-color .3s, border-color .3s; }
+    .form-check-circle .form-check-label::after {
+      content: "";
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      width: 0.525rem;
+      height: 0.9rem;
+      transform: translate(-50%, -60%) rotate(45deg);
+      border-top-style: none;
+      border-left-style: none;
+      border-bottom-style: solid;
+      border-bottom-width: 0.1875rem;
+      border-right-style: solid;
+      border-right-width: 0.1875rem;
+      transition: border-color .3s; }
+  .form-check-circle.small {
+    padding-left: 1.5996rem;
+    padding-right: 1.8rem; }
+    .form-check-circle.small .form-check-label::before {
+      width: 1.2rem;
+      height: 1.2rem; }
+    .form-check-circle.small .form-check-label::after {
+      top: 0.6rem;
+      left: 0.6rem;
+      width: 0.42rem;
+      height: 0.72rem;
+      border-bottom-width: 0.15rem;
+      border-right-width: 0.15rem; }
+
+.form-check-image {
+  position: relative; }
+  .form-check-image .form-check-input {
+    width: 0;
+    height: 0;
+    opacity: 0;
+    margin-top: 0;
+    margin-left: 0;
+    position: absolute;
+    z-index: -99999; }
+    .form-check-image .form-check-input:checked ~ .form-check-label {
+      background-color: #9d9d9d;
+      box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2); }
+      .form-check-image .form-check-input:checked ~ .form-check-label::before {
+        content: "";
+        display: block;
+        position: absolute;
+        z-index: 1;
+        top: -.5rem;
+        right: -.5rem;
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 99999px;
+        background-color: #9d9d9d; }
+      .form-check-image .form-check-input:checked ~ .form-check-label::after {
+        content: "";
+        position: absolute;
+        z-index: 1;
+        top: 0.75rem;
+        right: 0;
+        width: 0.75rem;
+        height: 1.25rem;
+        transform: translate(-50%, -60%) rotate(45deg);
+        border-top-style: none;
+        border-left-style: none;
+        border-bottom-style: solid;
+        border-bottom-width: 0.3125rem;
+        border-bottom-color: #fff;
+        border-right-style: solid;
+        border-right-width: 0.3125rem;
+        border-right-color: #fff;
+        transition: border-color .3s; }
+    .form-check-image .form-check-input:disabled ~ .form-check-label {
+      opacity: .5;
+      cursor: not-allowed; }
+  .form-check-image .form-check-label {
+    cursor: pointer;
+    padding: .5rem;
+    position: relative;
+    z-index: 0; }
+
+.form-horizontal .form-check-switch {
+  margin-top: 7px;
+  /* follow .control-label */ }
+
+.form-check-switch {
+  position: relative;
+  padding-left: 3.25rem; }
+  .form-check-switch .form-check-input {
+    width: 0;
+    height: 0;
+    opacity: 0;
+    margin-top: 0;
+    margin-left: 0;
+    position: absolute;
+    z-index: -99999; }
+    .form-check-switch .form-check-input:not(:checked) ~ .form-check-label::after {
+      left: 0.2rem;
+      background-color: #9d9d9d; }
+    .form-check-switch .form-check-input:checked ~ .form-check-label::before {
+      background-color: #9d9d9d; }
+    .form-check-switch .form-check-input:checked ~ .form-check-label::after {
+      left: 1.55rem;
+      background-color: #fff; }
+    .form-check-switch .form-check-input:disabled ~ .form-check-label {
+      opacity: .5;
+      cursor: not-allowed; }
+  .form-check-switch .form-check-label {
+    margin-bottom: 0;
+    cursor: pointer;
+    display: inline-block;
+    vertical-align: baseline;
+    font-weight: inherit; }
+    .form-check-switch .form-check-label::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 2.75rem;
+      height: 1.4rem;
+      border-radius: 99999px;
+      border-width: 1px;
+      border-style: solid;
+      border-color: #9d9d9d;
+      transition: background-color .3s; }
+    .form-check-switch .form-check-label::after {
+      content: "";
+      position: absolute;
+      top: 0.2rem;
+      width: 1rem;
+      height: 1rem;
+      background-color: #fff;
+      border-radius: 99999px;
+      transition: left .3s, background-color .3s; }
 
 .btn-dark {
   border-color: #171717;
@@ -1690,8 +1966,60 @@ b, strong, .bold, .font-weight-bold {
       .dropdown-caret.has-select:after {
         right: 1rem; } }
 
-.m2u-header.scroll {
-  background-color: #FFC83D; }
+.m2u-header .element-header {
+  color: #fff;
+  background-color: transparent;
+  transition: background-color .3s; }
+  .m2u-header .element-header a {
+    color: #fff; }
+    .m2u-header .element-header a:hover, .m2u-header .element-header a:focus, .m2u-header .element-header a:active, .m2u-header .element-header a.active {
+      text-decoration: none;
+      border-top-color: #fff; }
+  .m2u-header .element-header .btn {
+    background-color: transparent;
+    border-style: solid;
+    border-color: #fff;
+    border-width: 1px;
+    color: #fff; }
+    .m2u-header .element-header .btn:hover {
+      background-color: #FFC83D;
+      color: #171717;
+      border-color: #FFC83D; }
+  .m2u-header .element-header.scroll {
+    background-color: #FFC83D;
+    color: #171717; }
+    .m2u-header .element-header.scroll a {
+      color: #171717; }
+      .m2u-header .element-header.scroll a:hover, .m2u-header .element-header.scroll a:focus, .m2u-header .element-header.scroll a:active, .m2u-header .element-header.scroll a.active {
+        color: #fff; }
+    .m2u-header .element-header.scroll .btn {
+      border-color: #171717;
+      color: #171717; }
+      .m2u-header .element-header.scroll .btn:hover {
+        background-color: #171717;
+        color: #fff; }
+    .m2u-header .element-header.scroll .nav-links a {
+      color: #fff; }
+      @media (min-width: 992px) {
+        .m2u-header .element-header.scroll .nav-links a {
+          color: #171717; }
+          .m2u-header .element-header.scroll .nav-links a:hover, .m2u-header .element-header.scroll .nav-links a:focus, .m2u-header .element-header.scroll .nav-links a:active, .m2u-header .element-header.scroll .nav-links a.active {
+            border-top-color: #171717; } }
+
+.m2u-subheader .btn {
+  border-color: #fff;
+  background-color: transparent;
+  color: #fff; }
+  .m2u-subheader .btn:hover {
+    background-color: #fff;
+    color: #171717; }
+
+.m2u-subheader .dropdown-caret:hover:after {
+  border-right-color: #fff;
+  border-bottom-color: #fff; }
+
+.m2u-subheader .element-header {
+  transition: top .5s; }
 
 @font-face {
   font-family: "icomoon";

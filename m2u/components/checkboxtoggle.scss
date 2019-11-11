@@ -1,0 +1,93 @@
+$togglewidth: 2.75rem;
+$toggleheight: 1.4rem;
+$switchsize: 1rem;
+$togglepadding: (($toggleheight - $switchsize) / 2);
+$base: #9d9d9d;
+
+.form-horizontal .form-check-switch {
+  margin-top: 7px; /* follow .control-label */
+}
+
+.form-check-switch {
+  position: relative;
+  padding-left: $togglewidth + ($switchsize / 2);
+
+  .form-check-input {
+    width: 0;
+    height: 0;
+    opacity: 0;
+    margin-top: 0;
+    margin-left: 0;
+    position: absolute;
+    z-index: -99999;
+
+    &:not(:checked) {
+      ~.form-check-label {
+        &::before {
+          // background-color: rgba($base, .05);
+          // box-shadow: inset 0 0 .2rem 0 rgba($base,0.333);
+        }
+
+        &::after {
+          left: $togglepadding;
+          background-color: $base;
+        }
+      }
+    }
+
+    &:checked {
+      ~.form-check-label {
+        &::before {
+          background-color: $base;
+        }
+
+        &::after {
+          left: ($togglewidth - $switchsize - $togglepadding);
+          background-color: #fff;
+        }
+      }
+    }
+
+    &:disabled {
+      ~ .form-check-label {
+        opacity: .5;
+        cursor: not-allowed;
+      }
+    }
+  }
+
+
+  .form-check-label {
+    margin-bottom: 0;
+    cursor: pointer;
+    display: inline-block;
+    vertical-align: baseline;
+    font-weight: inherit;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: $togglewidth;
+      height: $toggleheight;
+      border-radius: 99999px;
+      border-width: 1px;
+      border-style: solid;
+      border-color: $base;
+      transition: background-color .3s;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: $togglepadding;
+      width: $switchsize;
+      height: $switchsize;
+      background-color: #fff;
+      border-radius: 99999px;
+      transition: left .3s, background-color .3s;
+    }
+
+  }
+}
