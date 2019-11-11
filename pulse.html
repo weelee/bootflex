@@ -12,6 +12,13 @@
     <link rel="stylesheet" href="/css/bootflex.css" />
     <link rel="stylesheet" href="/css/m2u.css" />
     <link rel="stylesheet" href="/css/pulse.css" />
+    <style>
+@media (min-width:576px) {
+  .rounded-xs-2 {
+    border-radius: .5rem;
+  }
+}
+    </style>
     <script src="/js/pulse.js"></script>
   </head>
 
@@ -223,25 +230,28 @@
             <div class="container max-w-lg">
               <form class="form-horizontal" name="" id="" method="" action="">
 
+                <!-- NRIC -->
                 <div class="form-group">
-                  <label for="nric-front" class="col-xs-12 col-sm-3 col-md-2 control-label text-mineshaft">NRIC Front</label>
+                  <label for="nric-front" class="col-xs-12 col-sm-2 control-label text-mineshaft">NRIC Front</label>
                   <div class="col-xs-12 col-sm-7 col-md-6 col-lg-5">
                     <input type="file" id="nric-front" class="form-control" accept=".jpg,.jpeg,.png,.gif" required>
                   </div>
                 </div>
 
                 <div class="form-group">
-                  <label for="nric-back" class="col-xs-12 col-sm-3 col-md-2 control-label text-mineshaft">NRIC Back</label>
+                  <label for="nric-back" class="col-xs-12 col-sm-2 control-label text-mineshaft">NRIC Back</label>
                   <div class="col-xs-12 col-sm-7 col-md-6 col-lg-5">
                     <input type="file" id="nric-back" class="form-control" accept=".jpg,.jpeg,.png,.gif" required>
                   </div>
                 </div>
+                <!-- /NRIC -->
 
                 <div>&nbsp;</div>
 
+                <!-- Other Required Documents: -->
                 <div id="group-addMoreDocument">
 
-                  <div class="form-group form-group-addMoreDocument">
+                  <div class="form-group form-group-addMoreDocument mb-4">
                     <div class="col-xs-12 col-sm-5 col-md-4 col-lg-3 d-flex mb-2 mb-sm-0">
                       <div class="border border-medium rounded dropdown-caret has-select w-100 d-flex">
                         <select class="form-control appearance-none focus-none border-0" name="doctype[]" required>
@@ -273,7 +283,7 @@
                           data-function="remove-element"
                           aria-controls=".form-group-addMoreDocument"
                         >
-                          <svg class="mr-2" style="width:1.5em; height:1.5em;" viewBox="0 0 100 100">
+                          <svg style="width:1.5em; height:1.5em;" viewBox="0 0 100 100">
                             <circle cx="50" cy="50" r="45" fill="none" stroke-width="7.5"></circle>
                             <line x1="32.5" y1="50" x2="67.5" y2="50" stroke-width="10"></line>
                           </svg>
@@ -284,7 +294,9 @@
                   </div>
 
                 </div>
+                <!-- /Other Required Documents -->
 
+                <!-- Add More Documents: -->
                 <div class="my-4">
                   <button 
                     type="button" 
@@ -301,6 +313,7 @@
                     <b>Add More Documents</b>
                   </button>
                 </div>
+                <!-- /Add More Documents -->
 
                 <div>&nbsp;</div>
 
@@ -323,6 +336,7 @@
           <!-- /END: content area -->
         </div>
 
+        <!-- Unsupported Browser: -->
         <div
           id="browserunsupported"
           class="flex-grow-1 my-5 text-center d-none"
@@ -335,7 +349,9 @@
             <h3>Chrome, Firefox, Safari and Edge.</h3>
           </div>
         </div>
+        <!-- /Unsupported Browser -->
 
+        <!-- Copyright: -->
         <div class="py-3">
           <div class="container">
             <div class="text-center text-medium font-size-dec">
@@ -356,6 +372,8 @@
             </div>
           </div>
         </div>
+        <!-- /Copyright -->
+
       </div>
     </div>
 
