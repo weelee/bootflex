@@ -301,22 +301,27 @@ b, strong, .bold, .font-weight-bold {
     .tabs-dark .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-dark path,
 .fill-dark polygon,
 .fill-dark circle,
 .fill-dark rect,
 .fill-dark ellipse {
   fill: #171717; }
 
+.fill-hover-dark:hover path,
 .fill-hover-dark:hover polygon,
 .fill-hover-dark:hover circle,
 .fill-hover-dark:hover rect,
-.fill-hover-dark:hover ellipse, .fill-hover-dark:focus polygon,
+.fill-hover-dark:hover ellipse, .fill-hover-dark:focus path,
+.fill-hover-dark:focus polygon,
 .fill-hover-dark:focus circle,
 .fill-hover-dark:focus rect,
-.fill-hover-dark:focus ellipse, .fill-hover-dark:active polygon,
+.fill-hover-dark:focus ellipse, .fill-hover-dark:active path,
+.fill-hover-dark:active polygon,
 .fill-hover-dark:active circle,
 .fill-hover-dark:active rect,
-.fill-hover-dark:active ellipse, .fill-hover-dark.active polygon,
+.fill-hover-dark:active ellipse, .fill-hover-dark.active path,
+.fill-hover-dark.active polygon,
 .fill-hover-dark.active circle,
 .fill-hover-dark.active rect,
 .fill-hover-dark.active ellipse {
@@ -432,22 +437,27 @@ b, strong, .bold, .font-weight-bold {
     .tabs-mineshaft .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-mineshaft path,
 .fill-mineshaft polygon,
 .fill-mineshaft circle,
 .fill-mineshaft rect,
 .fill-mineshaft ellipse {
   fill: #373737; }
 
+.fill-hover-mineshaft:hover path,
 .fill-hover-mineshaft:hover polygon,
 .fill-hover-mineshaft:hover circle,
 .fill-hover-mineshaft:hover rect,
-.fill-hover-mineshaft:hover ellipse, .fill-hover-mineshaft:focus polygon,
+.fill-hover-mineshaft:hover ellipse, .fill-hover-mineshaft:focus path,
+.fill-hover-mineshaft:focus polygon,
 .fill-hover-mineshaft:focus circle,
 .fill-hover-mineshaft:focus rect,
-.fill-hover-mineshaft:focus ellipse, .fill-hover-mineshaft:active polygon,
+.fill-hover-mineshaft:focus ellipse, .fill-hover-mineshaft:active path,
+.fill-hover-mineshaft:active polygon,
 .fill-hover-mineshaft:active circle,
 .fill-hover-mineshaft:active rect,
-.fill-hover-mineshaft:active ellipse, .fill-hover-mineshaft.active polygon,
+.fill-hover-mineshaft:active ellipse, .fill-hover-mineshaft.active path,
+.fill-hover-mineshaft.active polygon,
 .fill-hover-mineshaft.active circle,
 .fill-hover-mineshaft.active rect,
 .fill-hover-mineshaft.active ellipse {
@@ -563,22 +573,27 @@ b, strong, .bold, .font-weight-bold {
     .tabs-medium .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-medium path,
 .fill-medium polygon,
 .fill-medium circle,
 .fill-medium rect,
 .fill-medium ellipse {
   fill: #9d9d9d; }
 
+.fill-hover-medium:hover path,
 .fill-hover-medium:hover polygon,
 .fill-hover-medium:hover circle,
 .fill-hover-medium:hover rect,
-.fill-hover-medium:hover ellipse, .fill-hover-medium:focus polygon,
+.fill-hover-medium:hover ellipse, .fill-hover-medium:focus path,
+.fill-hover-medium:focus polygon,
 .fill-hover-medium:focus circle,
 .fill-hover-medium:focus rect,
-.fill-hover-medium:focus ellipse, .fill-hover-medium:active polygon,
+.fill-hover-medium:focus ellipse, .fill-hover-medium:active path,
+.fill-hover-medium:active polygon,
 .fill-hover-medium:active circle,
 .fill-hover-medium:active rect,
-.fill-hover-medium:active ellipse, .fill-hover-medium.active polygon,
+.fill-hover-medium:active ellipse, .fill-hover-medium.active path,
+.fill-hover-medium.active polygon,
 .fill-hover-medium.active circle,
 .fill-hover-medium.active rect,
 .fill-hover-medium.active ellipse {
@@ -694,22 +709,27 @@ b, strong, .bold, .font-weight-bold {
     .tabs-light .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-light path,
 .fill-light polygon,
 .fill-light circle,
 .fill-light rect,
 .fill-light ellipse {
   fill: #d7d7d7; }
 
+.fill-hover-light:hover path,
 .fill-hover-light:hover polygon,
 .fill-hover-light:hover circle,
 .fill-hover-light:hover rect,
-.fill-hover-light:hover ellipse, .fill-hover-light:focus polygon,
+.fill-hover-light:hover ellipse, .fill-hover-light:focus path,
+.fill-hover-light:focus polygon,
 .fill-hover-light:focus circle,
 .fill-hover-light:focus rect,
-.fill-hover-light:focus ellipse, .fill-hover-light:active polygon,
+.fill-hover-light:focus ellipse, .fill-hover-light:active path,
+.fill-hover-light:active polygon,
 .fill-hover-light:active circle,
 .fill-hover-light:active rect,
-.fill-hover-light:active ellipse, .fill-hover-light.active polygon,
+.fill-hover-light:active ellipse, .fill-hover-light.active path,
+.fill-hover-light.active polygon,
 .fill-hover-light.active circle,
 .fill-hover-light.active rect,
 .fill-hover-light.active ellipse {
@@ -825,22 +845,27 @@ b, strong, .bold, .font-weight-bold {
     .tabs-wildsand .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-wildsand path,
 .fill-wildsand polygon,
 .fill-wildsand circle,
 .fill-wildsand rect,
 .fill-wildsand ellipse {
   fill: #F5F5F5; }
 
+.fill-hover-wildsand:hover path,
 .fill-hover-wildsand:hover polygon,
 .fill-hover-wildsand:hover circle,
 .fill-hover-wildsand:hover rect,
-.fill-hover-wildsand:hover ellipse, .fill-hover-wildsand:focus polygon,
+.fill-hover-wildsand:hover ellipse, .fill-hover-wildsand:focus path,
+.fill-hover-wildsand:focus polygon,
 .fill-hover-wildsand:focus circle,
 .fill-hover-wildsand:focus rect,
-.fill-hover-wildsand:focus ellipse, .fill-hover-wildsand:active polygon,
+.fill-hover-wildsand:focus ellipse, .fill-hover-wildsand:active path,
+.fill-hover-wildsand:active polygon,
 .fill-hover-wildsand:active circle,
 .fill-hover-wildsand:active rect,
-.fill-hover-wildsand:active ellipse, .fill-hover-wildsand.active polygon,
+.fill-hover-wildsand:active ellipse, .fill-hover-wildsand.active path,
+.fill-hover-wildsand.active polygon,
 .fill-hover-wildsand.active circle,
 .fill-hover-wildsand.active rect,
 .fill-hover-wildsand.active ellipse {
@@ -956,22 +981,27 @@ b, strong, .bold, .font-weight-bold {
     .tabs-white .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-white path,
 .fill-white polygon,
 .fill-white circle,
 .fill-white rect,
 .fill-white ellipse {
   fill: #fff; }
 
+.fill-hover-white:hover path,
 .fill-hover-white:hover polygon,
 .fill-hover-white:hover circle,
 .fill-hover-white:hover rect,
-.fill-hover-white:hover ellipse, .fill-hover-white:focus polygon,
+.fill-hover-white:hover ellipse, .fill-hover-white:focus path,
+.fill-hover-white:focus polygon,
 .fill-hover-white:focus circle,
 .fill-hover-white:focus rect,
-.fill-hover-white:focus ellipse, .fill-hover-white:active polygon,
+.fill-hover-white:focus ellipse, .fill-hover-white:active path,
+.fill-hover-white:active polygon,
 .fill-hover-white:active circle,
 .fill-hover-white:active rect,
-.fill-hover-white:active ellipse, .fill-hover-white.active polygon,
+.fill-hover-white:active ellipse, .fill-hover-white.active path,
+.fill-hover-white.active polygon,
 .fill-hover-white.active circle,
 .fill-hover-white.active rect,
 .fill-hover-white.active ellipse {
@@ -1087,22 +1117,27 @@ b, strong, .bold, .font-weight-bold {
     .tabs-green .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-green path,
 .fill-green polygon,
 .fill-green circle,
 .fill-green rect,
 .fill-green ellipse {
   fill: #389a63; }
 
+.fill-hover-green:hover path,
 .fill-hover-green:hover polygon,
 .fill-hover-green:hover circle,
 .fill-hover-green:hover rect,
-.fill-hover-green:hover ellipse, .fill-hover-green:focus polygon,
+.fill-hover-green:hover ellipse, .fill-hover-green:focus path,
+.fill-hover-green:focus polygon,
 .fill-hover-green:focus circle,
 .fill-hover-green:focus rect,
-.fill-hover-green:focus ellipse, .fill-hover-green:active polygon,
+.fill-hover-green:focus ellipse, .fill-hover-green:active path,
+.fill-hover-green:active polygon,
 .fill-hover-green:active circle,
 .fill-hover-green:active rect,
-.fill-hover-green:active ellipse, .fill-hover-green.active polygon,
+.fill-hover-green:active ellipse, .fill-hover-green.active path,
+.fill-hover-green.active polygon,
 .fill-hover-green.active circle,
 .fill-hover-green.active rect,
 .fill-hover-green.active ellipse {
@@ -1218,22 +1253,27 @@ b, strong, .bold, .font-weight-bold {
     .tabs-turquoise .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-turquoise path,
 .fill-turquoise polygon,
 .fill-turquoise circle,
 .fill-turquoise rect,
 .fill-turquoise ellipse {
   fill: #87ced3; }
 
+.fill-hover-turquoise:hover path,
 .fill-hover-turquoise:hover polygon,
 .fill-hover-turquoise:hover circle,
 .fill-hover-turquoise:hover rect,
-.fill-hover-turquoise:hover ellipse, .fill-hover-turquoise:focus polygon,
+.fill-hover-turquoise:hover ellipse, .fill-hover-turquoise:focus path,
+.fill-hover-turquoise:focus polygon,
 .fill-hover-turquoise:focus circle,
 .fill-hover-turquoise:focus rect,
-.fill-hover-turquoise:focus ellipse, .fill-hover-turquoise:active polygon,
+.fill-hover-turquoise:focus ellipse, .fill-hover-turquoise:active path,
+.fill-hover-turquoise:active polygon,
 .fill-hover-turquoise:active circle,
 .fill-hover-turquoise:active rect,
-.fill-hover-turquoise:active ellipse, .fill-hover-turquoise.active polygon,
+.fill-hover-turquoise:active ellipse, .fill-hover-turquoise.active path,
+.fill-hover-turquoise.active polygon,
 .fill-hover-turquoise.active circle,
 .fill-hover-turquoise.active rect,
 .fill-hover-turquoise.active ellipse {
@@ -1349,22 +1389,27 @@ b, strong, .bold, .font-weight-bold {
     .tabs-gold .nav-tabs > li.active a {
       font-weight: bold; }
 
+.fill-gold path,
 .fill-gold polygon,
 .fill-gold circle,
 .fill-gold rect,
 .fill-gold ellipse {
   fill: #FFC83D; }
 
+.fill-hover-gold:hover path,
 .fill-hover-gold:hover polygon,
 .fill-hover-gold:hover circle,
 .fill-hover-gold:hover rect,
-.fill-hover-gold:hover ellipse, .fill-hover-gold:focus polygon,
+.fill-hover-gold:hover ellipse, .fill-hover-gold:focus path,
+.fill-hover-gold:focus polygon,
 .fill-hover-gold:focus circle,
 .fill-hover-gold:focus rect,
-.fill-hover-gold:focus ellipse, .fill-hover-gold:active polygon,
+.fill-hover-gold:focus ellipse, .fill-hover-gold:active path,
+.fill-hover-gold:active polygon,
 .fill-hover-gold:active circle,
 .fill-hover-gold:active rect,
-.fill-hover-gold:active ellipse, .fill-hover-gold.active polygon,
+.fill-hover-gold:active ellipse, .fill-hover-gold.active path,
+.fill-hover-gold.active polygon,
 .fill-hover-gold.active circle,
 .fill-hover-gold.active rect,
 .fill-hover-gold.active ellipse {

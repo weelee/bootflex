@@ -360,6 +360,7 @@
   }
 
   .fill-#{$colour-name} {
+    path,
     polygon,
     circle,
     rect,
@@ -373,6 +374,7 @@
     &:focus,
     &:active,
     &.active {
+      path,
       polygon,
       circle,
       rect,
