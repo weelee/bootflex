@@ -386,28 +386,28 @@ b, strong, .bold, .font-weight-bold {
         display: block;
         position: absolute;
         z-index: 1;
-        top: -.5rem;
-        right: -.5rem;
-        width: 2.5rem;
-        height: 2.5rem;
+        top: -.5em;
+        right: -.5em;
+        width: 2.5em;
+        height: 2.5em;
         border-radius: 99999px;
         background-color: #9d9d9d; }
       .form-check-image .form-check-input:checked ~ .form-check-label::after {
         content: "";
         position: absolute;
         z-index: 1;
-        top: 0.75rem;
+        top: 0.75em;
         right: 0;
-        width: 0.75rem;
-        height: 1.25rem;
+        width: 0.75em;
+        height: 1.25em;
         transform: translate(-50%, -60%) rotate(45deg);
         border-top-style: none;
         border-left-style: none;
         border-bottom-style: solid;
-        border-bottom-width: 0.3125rem;
+        border-bottom-width: 0.25em;
         border-bottom-color: #fff;
         border-right-style: solid;
-        border-right-width: 0.3125rem;
+        border-right-width: 0.25em;
         border-right-color: #fff;
         transition: border-color .3s; }
     .form-check-image .form-check-input:disabled ~ .form-check-label {
@@ -828,8 +828,8 @@ b, strong, .bold, .font-weight-bold {
   .form-check-image.medium .form-check-input:checked ~ .form-check-label::before {
     background-color: #9d9d9d; }
   .form-check-image.medium .form-check-input:checked ~ .form-check-label::after {
-    border-bottom-color: #171717;
-    border-right-color: #171717; }
+    border-bottom-color: #fff;
+    border-right-color: #fff; }
 
 .link-medium a {
   color: #9d9d9d; }
@@ -1533,8 +1533,8 @@ b, strong, .bold, .font-weight-bold {
   .form-check-image.turquoise .form-check-input:checked ~ .form-check-label::before {
     background-color: #87ced3; }
   .form-check-image.turquoise .form-check-input:checked ~ .form-check-label::after {
-    border-bottom-color: #171717;
-    border-right-color: #171717; }
+    border-bottom-color: #fff;
+    border-right-color: #fff; }
 
 .link-turquoise a {
   color: #87ced3; }
@@ -1674,8 +1674,8 @@ b, strong, .bold, .font-weight-bold {
   .form-check-image.gold .form-check-input:checked ~ .form-check-label::before {
     background-color: #FFC83D; }
   .form-check-image.gold .form-check-input:checked ~ .form-check-label::after {
-    border-bottom-color: #171717;
-    border-right-color: #171717; }
+    border-bottom-color: #fff;
+    border-right-color: #fff; }
 
 .link-gold a {
   color: #FFC83D; }

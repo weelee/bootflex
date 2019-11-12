@@ -1,4 +1,4 @@
-$size: 2.5rem;
+$size: 2.5em;
 $base: #9d9d9d;
 
 .form-check-image {
@@ -23,8 +23,8 @@ $base: #9d9d9d;
           display: block;
           position: absolute;
           z-index: 1;
-          top: -.5rem;
-          right: -.5rem;
+          top: -.5em;
+          right: -.5em;
           width: $size;
           height: $size;
           border-radius: 99999px;
@@ -35,7 +35,7 @@ $base: #9d9d9d;
           content: "";
           position: absolute;
           z-index: 1;
-          top: 0.75rem;
+          top: 0.75em;
           right: 0;
           width: $size * .3;
           height: $size * .5;
@@ -43,10 +43,10 @@ $base: #9d9d9d;
           border-top-style: none;
           border-left-style: none;
           border-bottom-style: solid;
-          border-bottom-width: $size * .125;
+          border-bottom-width: $size * .1;
           border-bottom-color: #fff;
           border-right-style: solid;
-          border-right-width: $size * .125;
+          border-right-width: $size * .1;
           border-right-color: #fff;
           transition: border-color .3s;
         }
