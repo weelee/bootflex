@@ -177,9 +177,58 @@ var setupSizeRef = function () {
 /* /Size reference */
 
 
+/* Countdown: */
+function onTimerExpire (timer) {
+  window.close ();
+}
+
+function timerStart (timer) {
+  var seconds = parseInt (timer.getAttribute ('data-timer'));
+  if (isNaN (seconds)) {
+    return;
+  }
+
+  window._timer_pulse.push (
+    setInterval (
+      function () {
+        if (seconds === 0) {
+          clearInterval (window._timer_pulse[timer.getAttribute ('_timer-pulse')]);
+          var callback = timer.getAttribute ('aria-callback');
+          if (callback) {
+            var fn = window[callback];
+            if (typeof fn === "function") {
+              fn.call (this, timer);
+            }
+          }
+        }
+        else {
+          seconds -= 1;
+          timer.innerHTML = seconds;
+        }
+      },
+      1000
+    )
+  );
+
+  timer.setAttribute ('_timer-pulse', window._timer_pulse.length - 1);
+}
+
+var setupTimer = function () {
+  window._timer_pulse = [];
+  var timers = document.querySelectorAll ('[data-timer]');
+  timers.forEach (
+    function (timer) {
+      timerStart (timer);
+    }
+  );
+};
+/* /Countdown */
+
+
 document.addEventListener("DOMContentLoaded", function() {
    setupSizeRef ();
    setupCollapse ();
    setupAddMoreDocument ();
    setupRemoveElement ();
+   setupTimer ();
 });
